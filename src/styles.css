@@ -246,10 +246,40 @@ a { color: inherit; }
 .story-timeline span { color: var(--cyan); font: 600 11px "Oswald"; }
 .story-timeline h3 { margin: 30px 0 10px; color: white; font: 600 28px "Cormorant Garamond"; }
 .story-timeline p { color: #a6a7bd; font: 600 15px/1.7 "Cormorant Garamond"; }
-.quote-band { margin: 50px calc(clamp(24px, 7vw, 112px) * -1) 0; min-height: 360px; display: grid; place-items: center; background: linear-gradient(120deg, #31102e, #111837 55%, #142553); text-align: center; box-shadow: inset 0 1px rgba(66,186,255,.12); }
-.quote-kicker { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .24em; text-transform: uppercase; }
-.quote-band blockquote { margin: 20px 24px 12px; color: white; font: 600 clamp(42px, 6vw, 76px)/1 "Cormorant Garamond"; text-shadow: 0 0 30px rgba(66,186,255,.12); }
-.quote-band cite { color: #aeb1c8; font: 600 9px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
+.story-scenes { margin-top: 100px; padding-top: 36px; border-top: 1px solid rgba(66,186,255,.14); }
+.story-scenes .section-heading { margin-bottom: 42px; }
+.story-scenes .section-heading h2 { max-width: 760px; font-size: clamp(48px, 6vw, 78px); line-height: .9; }
+.story-scene-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: start; }
+.story-scene { overflow: hidden; border: 1px solid rgba(66,186,255,.15); background: linear-gradient(160deg, #15172e, #0b0c1e 72%); }
+.story-scene:nth-child(2) { margin-top: 42px; }
+.story-scene-image { height: 300px; position: relative; overflow: hidden; background: #10142e; }
+.story-scene-image::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(0deg, rgba(5,6,17,.68), transparent); }
+.story-scene-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; filter: saturate(.78) contrast(1.08); transition: transform .8s, filter .5s; }
+.story-scene:hover .story-scene-image img { transform: scale(1.04); filter: saturate(.95) contrast(1.05); }
+.story-scene-image > span { position: absolute; z-index: 1; left: 20px; bottom: 17px; color: white; font: 600 11px "Oswald"; letter-spacing: .14em; }
+.story-scene-copy { min-height: 260px; padding: 26px; }
+.story-scene-copy > span { color: var(--cyan); font: 600 9px "Oswald"; letter-spacing: .15em; text-transform: uppercase; }
+.story-scene-copy h3 { margin: 18px 0 12px; color: white; font: 600 30px/1 "Cormorant Garamond"; }
+.story-scene-copy p { margin: 0; color: #a6a7bd; font: 600 15px/1.7 "Cormorant Garamond"; }
+.don-words { margin: 90px calc(clamp(24px, 7vw, 112px) * -1) 0; padding: 100px clamp(24px, 7vw, 112px); background: radial-gradient(ellipse at 85% 10%, rgba(255,47,121,.12), transparent 34%), linear-gradient(135deg, #10142e, #09091c 68%); }
+.don-words-heading { max-width: 760px; margin-bottom: 48px; }
+.don-words-heading > p, .conversation-heading > span { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .2em; text-transform: uppercase; }
+.don-words-heading h2 { margin: 16px 0; color: white; font: 600 clamp(48px, 6.5vw, 86px)/.88 "Oswald"; letter-spacing: -.04em; }
+.don-words-heading > span { color: #a6a7bd; font: 600 17px/1.6 "Cormorant Garamond"; }
+.bonasera-conversation { display: grid; grid-template-columns: .72fr 1.28fr; gap: 48px; padding: clamp(28px, 5vw, 60px); border: 1px solid rgba(66,186,255,.18); background: rgba(5,6,17,.42); }
+.conversation-heading h3 { margin: 18px 0 0; color: white; font: 600 clamp(30px, 3.5vw, 44px)/1 "Cormorant Garamond"; }
+.conversation-lines { display: grid; gap: 14px; }
+.conversation-line { margin: 0; padding: 16px 20px; border-left: 2px solid rgba(66,186,255,.44); background: rgba(255,255,255,.025); }
+.conversation-line.vito-line { border-left-color: var(--pink); }
+.conversation-line > span { color: var(--cyan); font: 600 8px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
+.conversation-line.vito-line > span { color: var(--hot); }
+.conversation-line p { margin: 8px 0 0; color: white; font: 600 20px/1.35 "Cormorant Garamond"; }
+.don-quote-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+.don-quote { min-height: 230px; display: flex; flex-direction: column; align-items: flex-start; padding: 26px; border: 1px solid rgba(66,186,255,.13); background: rgba(255,255,255,.025); }
+.don-quote > span { color: var(--cyan); font: 600 8px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
+.don-quote blockquote { flex: 1; margin: 24px 0; color: white; font: 600 23px/1.2 "Cormorant Garamond"; }
+.don-quote cite { color: #ff72a9; font: 600 9px "Oswald"; letter-spacing: .1em; text-transform: uppercase; }
+.don-quote cite small { display: block; margin-top: 6px; color: #9295ad; font-size: 8px; }
 
 .family { min-height: 820px; background: #080816; color: var(--paper); padding-top: 94px; }
 .family-stage { min-height: 726px; padding: 50px clamp(24px, 7vw, 112px) 80px; }
@@ -278,6 +308,13 @@ a { color: inherit; }
 .character-overlay > span { color: var(--cyan); font: 600 9px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
 .character-overlay blockquote { margin: 14px 0 12px; color: white; font: 600 26px/1.05 "Cormorant Garamond"; }
 .character-overlay p { color: #aaaac0; font: 600 13px/1.55 "Cormorant Garamond"; }
+.family-dynamics { padding: 100px 0 30px; }
+.family-dynamics .wide-heading { padding: 0; }
+.family-dynamics-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 38px; }
+.family-dynamic { min-height: 260px; padding: 30px; border: 1px solid rgba(66,186,255,.14); background: linear-gradient(145deg, rgba(20,23,43,.86), rgba(11,12,29,.72)); }
+.family-dynamic > span { color: var(--cyan); font: 600 9px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
+.family-dynamic h3 { margin: 24px 0 12px; color: white; font: 600 30px/1 "Cormorant Garamond"; }
+.family-dynamic p { margin: 0; color: #aaaac0; font: 600 15px/1.7 "Cormorant Garamond"; }
 .moe-section { display: grid; grid-template-columns: .95fr 1.05fr; min-height: 440px; margin-top: 18px; border: 1px solid rgba(66,186,255,.14); direction: ltr; }
 .moe-image { min-height: 440px; overflow: hidden; }
 .moe-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; filter: saturate(.78) contrast(1.08); }
@@ -321,6 +358,7 @@ a { color: inherit; }
 .glow { position: absolute; z-index: 2; width: 220px; height: 220px; right: 12%; top: 10%; border-radius: 50%; background: rgba(66,186,255,.18); filter: blur(60px); }
 .production-strip { height: 125px; display: grid; grid-template-columns: repeat(4, 1fr); background: #11142a; direction: ltr; border-top: 1px solid rgba(66,186,255,.12); }
 .production-strip > div { display: flex; flex-direction: column; justify-content: center; padding: 0 clamp(18px, 3vw, 48px); border-right: 1px solid rgba(66,186,255,.12); }
+.legacy-continuation { margin: 18px clamp(24px, 7vw, 112px) 80px; }
 .production-strip span { color: #8588a1; font: 600 8px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
 .production-strip strong { margin-top: 7px; color: white; font: 600 18px "Cormorant Garamond"; }
 
@@ -355,25 +393,56 @@ a { color: inherit; }
 .chapter-copy blockquote { max-width: 620px; margin: 24px 0 14px; padding-left: 20px; border-left: 1px solid var(--cyan); color: white; font: 600 28px/1.12 "Cormorant Garamond"; }
 .chapter-copy p { max-width: 560px; color: #b0b1c5; font: 600 17px/1.75 "Cormorant Garamond"; }
 .chapter-copy small { margin-top: 28px; color: var(--cyan); font: 600 8px "Oswald"; letter-spacing: .14em; text-transform: uppercase; }
-.wide-biography { padding: 110px clamp(24px, 7vw, 112px); background: #080816; }
 .wide-heading { display: grid; grid-template-columns: 1fr 2fr; align-items: end; margin-bottom: 60px; border-bottom: 1px solid rgba(66,186,255,.14); }
 .wide-heading h2 { margin: 0 0 28px; color: white; font: 600 clamp(52px, 7vw, 92px)/.82 "Oswald"; letter-spacing: -.04em; }
-.biography-grid { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid rgba(66,186,255,.14); border-left: 1px solid rgba(66,186,255,.14); }
-.bio-block { min-height: 330px; padding: 42px; border-right: 1px solid rgba(66,186,255,.14); border-bottom: 1px solid rgba(66,186,255,.14); }
-.bio-block img { width: 100%; height: 250px; object-fit: cover; object-position: center 22%; margin-bottom: 28px; border: 1px solid rgba(66,186,255,.12); filter: saturate(.82) contrast(1.08); }
-.bio-block span { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
-.bio-block h3 { margin: 28px 0 14px; color: white; font: 600 34px "Cormorant Garamond"; }
-.bio-block p { max-width: 520px; color: #a6a7bd; font: 600 16px/1.7 "Cormorant Garamond"; }
-.bio-block blockquote { margin: 24px 0 0; color: #ff72a9; font: italic 600 18px "Cormorant Garamond"; }
-.enemies-section { min-height: 760px; padding: 110px clamp(24px, 7vw, 112px); background: linear-gradient(145deg, #10142e, #09091c); }
-.enemies-heading { display: grid; grid-template-columns: 1fr 2fr; align-items: end; margin-bottom: 60px; border-bottom: 1px solid rgba(66,186,255,.14); }
-.enemies-heading h2 { margin: 0 0 28px; color: white; font: 600 clamp(52px, 7vw, 92px)/.82 "Oswald"; letter-spacing: -.04em; }
-.enemy-list { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid rgba(66,186,255,.14); }
-.enemy-list > div { min-height: 250px; padding: 32px; border-right: 1px solid rgba(66,186,255,.14); border-bottom: 1px solid rgba(66,186,255,.14); }
-.enemy-list > div img { width: 100%; height: 190px; object-fit: cover; object-position: center 20%; margin-bottom: 24px; border: 1px solid rgba(66,186,255,.12); filter: saturate(.78) contrast(1.08); }
-.enemy-list span { color: var(--cyan); font: 600 9px "Oswald"; }
-.enemy-list h3 { margin: 38px 0 10px; color: white; font: 600 28px "Cormorant Garamond"; }
-.enemy-list p { color: #a6a7bd; font: 600 15px/1.65 "Cormorant Garamond"; }
+.home-family { padding: 112px clamp(24px, 7vw, 112px); background: radial-gradient(ellipse at 12% 50%, rgba(255,47,121,.1), transparent 38%), #080816; }
+.home-section-heading { display: grid; grid-template-columns: 1.2fr .8fr; align-items: end; gap: clamp(32px, 7vw, 100px); }
+.home-section-heading > .reveal > p { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .2em; text-transform: uppercase; }
+.home-section-heading h2 { margin: 20px 0 32px; color: white; font: 600 clamp(58px, 7.5vw, 104px)/.82 "Oswald"; letter-spacing: -.05em; }
+.home-section-intro { max-width: 440px; justify-self: end; padding-bottom: 24px; }
+.home-section-intro p { margin: 0; color: #aaaabe; font: 600 18px/1.7 "Cormorant Garamond"; }
+.family-house { display: grid; grid-template-columns: .72fr 1.28fr; gap: 18px; margin-top: 24px; }
+.family-don { min-height: 680px; position: relative; overflow: hidden; border: 1px solid rgba(66,186,255,.18); background: #111329; }
+.family-don::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(5,6,17,.96), transparent 65%); }
+.family-don img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; object-position: center 25%; filter: saturate(.75) contrast(1.1); }
+.family-don > div { position: absolute; z-index: 1; left: 32px; right: 24px; bottom: 34px; }
+.family-don span, .family-lineage-heading > span, .family-advisors > span { color: var(--cyan); font: 600 9px "Oswald"; letter-spacing: .18em; text-transform: uppercase; }
+.family-don h3 { margin: 14px 0 6px; color: white; font: 600 clamp(32px, 4vw, 52px)/1 "Cormorant Garamond"; }
+.family-don small { color: #bbbcd1; font: 600 12px "Oswald"; letter-spacing: .12em; text-transform: uppercase; }
+.family-lineage { padding: clamp(28px, 4vw, 56px); border: 1px solid rgba(66,186,255,.14); background: linear-gradient(145deg, rgba(18,20,43,.9), rgba(9,9,28,.9)); }
+.family-lineage-heading { padding-bottom: 28px; border-bottom: 1px solid rgba(66,186,255,.15); }
+.family-lineage-heading h3 { max-width: 540px; margin: 14px 0 0; color: white; font: 600 clamp(28px, 3.6vw, 48px)/1 "Cormorant Garamond"; }
+.family-children { display: grid; grid-template-columns: repeat(2, 1fr); }
+.family-child { min-height: 150px; padding: 25px 22px 18px 0; border-bottom: 1px solid rgba(66,186,255,.12); }
+.family-child:nth-child(odd) { border-right: 1px solid rgba(66,186,255,.12); }
+.family-child:nth-child(even) { padding-left: 22px; }
+.family-child > span { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .16em; }
+.family-child h4 { margin: 12px 0 6px; color: white; font: 600 24px "Cormorant Garamond"; }
+.family-child small, .family-advisor small { color: #9295ad; font: 500 9px "Oswald"; letter-spacing: .1em; text-transform: uppercase; }
+.family-advisors { display: grid; grid-template-columns: 1fr; gap: 12px; padding-top: 24px; }
+.family-advisors > span { margin-bottom: 4px; }
+.family-advisor { display: flex; justify-content: space-between; gap: 16px; padding: 0 0 12px; border-bottom: 1px solid rgba(66,186,255,.1); }
+.family-advisor strong { color: #e7e8f2; font: 600 16px "Cormorant Garamond"; }
+.home-opposition { padding: 112px clamp(24px, 7vw, 112px); background: linear-gradient(145deg, #10142e, #09091c 68%); }
+.opposition-heading { margin-bottom: 42px; }
+.opposition-heading h2 { max-width: 760px; }
+.opposition-feature { display: grid; grid-template-columns: 1fr 1fr; min-height: 520px; border: 1px solid rgba(66,186,255,.16); background: #0c0d22; }
+.opposition-feature-image { min-height: 520px; overflow: hidden; }
+.opposition-feature-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; filter: saturate(.76) contrast(1.08); }
+.opposition-feature-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(32px, 6vw, 78px); }
+.opposition-feature-copy > span, .opposition-roster-heading > span { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .18em; text-transform: uppercase; }
+.opposition-feature-copy h3 { margin: 20px 0 8px; color: white; font: 600 clamp(42px, 5vw, 68px)/.9 "Oswald"; letter-spacing: -.04em; }
+.opposition-feature-copy small { color: var(--cyan); font: 600 9px "Oswald"; letter-spacing: .1em; text-transform: uppercase; }
+.opposition-feature-copy p { color: #aaaabe; font: 600 17px/1.7 "Cormorant Garamond"; }
+.opposition-feature-copy blockquote { margin: 14px 0 0; padding-left: 18px; border-left: 1px solid var(--pink); color: white; font: italic 600 22px/1.25 "Cormorant Garamond"; }
+.opposition-roster { display: grid; grid-template-columns: .7fr 1.3fr; margin-top: 76px; }
+.opposition-roster-heading { grid-row: span 8; padding: 26px 40px 0 0; border-top: 1px solid rgba(255,47,121,.35); }
+.opposition-roster-heading p { max-width: 250px; margin-top: 22px; color: white; font: 600 34px/1.05 "Cormorant Garamond"; }
+.opposition-entry { display: grid; grid-template-columns: 44px .8fr 1.2fr; align-items: start; gap: 22px; padding: 24px 0; border-top: 1px solid rgba(66,186,255,.13); }
+.opposition-entry > span { padding-top: 4px; color: var(--hot); font: 600 10px "Oswald"; }
+.opposition-entry h3 { margin: 0 0 5px; color: white; font: 600 22px "Cormorant Garamond"; }
+.opposition-entry small { color: var(--cyan); font: 500 8px "Oswald"; letter-spacing: .12em; text-transform: uppercase; }
+.opposition-entry p { margin: 0; color: #9699b0; font: 600 14px/1.6 "Cormorant Garamond"; }
 
 @media (max-width: 900px) {
   .nav { grid-template-columns: 1fr auto; }
@@ -382,18 +451,24 @@ a { color: inherit; }
   .menu-button { display: grid; }
   .hero-copy { width: 82%; }
   .hero-meta { display: none; }
-  .section-heading, .wide-heading, .enemies-heading { grid-template-columns: 1fr; }
+  .section-heading, .wide-heading { grid-template-columns: 1fr; }
   .story-grid, .family-layout, .legacy-grid { grid-template-columns: 1fr; }
   .story-card { height: 520px; }
-  .story-timeline, .family-cards { grid-template-columns: 1fr; }
-  .quote-band { margin-left: -24px; margin-right: -24px; }
+  .story-timeline, .family-cards, .family-dynamics-grid { grid-template-columns: 1fr; }
+  .story-scene-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .story-scene:last-child { grid-column: 1 / -1; width: calc(50% - 9px); justify-self: center; }
+  .bonasera-conversation { grid-template-columns: 1fr; gap: 24px; }
+  .don-quote-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .home-circle { grid-template-columns: 1fr; min-height: 420px; }
   .portrait-chapter { grid-template-columns: 1fr; }
   .chapter-visual { min-height: 520px; }
   .chapter-dark .chapter-visual { order: 1; }
   .chapter-dark .chapter-copy { order: 2; }
-  .biography-grid { grid-template-columns: 1fr; }
-  .enemy-list { grid-template-columns: repeat(2, 1fr); }
+  .home-section-heading, .family-house, .opposition-feature { grid-template-columns: 1fr; }
+  .home-section-intro { justify-self: start; }
+  .family-don { min-height: 560px; }
+  .opposition-roster { grid-template-columns: 1fr; }
+  .opposition-roster-heading { grid-row: auto; padding: 0 0 16px; }
   .vito-chapter, .vito-chapter.reverse { grid-template-columns: 1fr; direction: ltr; }
   .moe-section { grid-template-columns: 1fr; }
   .legacy-copy { min-height: 520px; }
@@ -411,6 +486,11 @@ a { color: inherit; }
   .hero-actions { align-items: flex-start; flex-direction: column; }
   .story { padding: 110px 24px 0; }
   .section-heading h2 { font-size: 52px; }
+  .story-scene-list { grid-template-columns: 1fr; }
+  .story-scene:nth-child(2) { margin-top: 0; }
+  .story-scene:last-child { grid-column: auto; width: auto; }
+  .don-words { margin-left: -24px; margin-right: -24px; padding: 80px 24px; }
+  .don-quote-grid { grid-template-columns: 1fr; }
   .story-card { height: 420px; }
   .family-stage { padding: 36px 24px 70px; }
   .portrait { height: 430px; }
@@ -420,9 +500,14 @@ a { color: inherit; }
   .chapter-visual { min-height: 430px; }
   .chapter-copy { padding: 70px 24px; }
   .chapter-copy h3 { font-size: 52px; }
-  .wide-biography, .enemies-section { padding: 80px 24px; }
-  .wide-heading h2, .enemies-heading h2 { font-size: 50px; }
-  .enemy-list { grid-template-columns: 1fr; }
+  .home-family, .home-opposition { padding: 80px 24px; }
+  .home-section-heading h2 { font-size: 58px; }
+  .family-don { min-height: 460px; }
+  .family-child { min-height: 130px; }
+  .family-advisor { align-items: flex-start; flex-direction: column; gap: 4px; }
+  .opposition-feature-image { min-height: 360px; }
+  .opposition-entry { grid-template-columns: 32px 1fr; gap: 12px; }
+  .opposition-entry p { grid-column: 2; }
   .legacy-copy { padding: 70px 24px; }
   .legacy-image { height: 430px; }
   .award-row { flex-direction: column; align-items: flex-start; }
