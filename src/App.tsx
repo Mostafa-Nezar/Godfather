@@ -256,7 +256,7 @@ function Story() {
     <section className="story page-section">
       <Reveal className="section-heading"><p>01 · The Story</p><h2>An offer you cannot refuse.</h2></Reveal>
       <div className="story-grid">
-        <Reveal className="story-card"><img src={tmdbPoster} alt="The Godfather original movie poster" /><div className="card-shade" /><span className="card-number">1972 · NEW YORK</span></Reveal>
+        <Reveal className="story-card"><img src={Poster} alt="Neon noir The Godfather poster" /><div className="card-shade" /><span className="card-number">1972 · NEW YORK</span></Reveal>
         <Reveal className="story-copy">
           <span className="quote-mark">“</span>
           <blockquote>I dreamed of building a different kind of family.</blockquote>
@@ -377,7 +377,7 @@ function Legacy() {
     <section className="legacy page-section">
       <div className="legacy-grid">
         <Reveal className="legacy-copy"><p className="eyebrow">03 · The Legacy</p><h2>When the shadow speaks, <em>an empire listens.</em></h2><p>A visual world inspired by cold whispers, dark streets, and the classic scent of roses and old leather. Timeless cinema meets neon noir.</p><div className="award-row"><span>3 Academy Awards</span><span>11 Oscar nominations</span></div><Link className="outline-button" to="/">Back home <span>↑</span></Link></Reveal>
-        <Reveal className="legacy-image"><img src={tmdbBackdrop} alt="The Godfather cinematic backdrop" /><div className="glow" /></Reveal>
+        <Reveal className="legacy-image"><img src={Scene} alt="Neon noir Godfather hat and roses scene" /><div className="glow" /></Reveal>
       </div>
       <div className="production-strip">
         <Reveal><span>Picture</span><strong>The Godfather</strong></Reveal>
