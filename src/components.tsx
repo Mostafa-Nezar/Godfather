@@ -31,6 +31,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           <NavLink to="/story">Story</NavLink>
           <NavLink to="/family">Family</NavLink>
           <NavLink to="/legacy">Legacy</NavLink>
+          <NavLink to="/sicily">Sicily</NavLink>
         </nav>
 
         <button

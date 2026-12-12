@@ -66,15 +66,15 @@ a { color: inherit; }
   line-height: .82;
   filter: drop-shadow(0 0 12px rgba(255,47,121,.18));
 }
-.brand span { color: var(--pink); font: 600 9px "Oswald"; letter-spacing: .62em; }
-.brand strong { margin-top: 7px; font: 600 22px "Oswald"; letter-spacing: .06em; }
+.brand span { color: var(--pink); font: italic 600 10px "Cormorant Garamond"; letter-spacing: .42em; }
+.brand strong { margin-top: 5px; font: 700 24px "Cormorant Garamond"; letter-spacing: .1em; }
 .nav nav { display: flex; gap: clamp(18px, 3vw, 44px); }
 .nav nav a {
   position: relative;
   color: #bbbcd1;
   text-decoration: none;
-  font: 500 11px "Oswald";
-  letter-spacing: .14em;
+  font: 600 14px "Cormorant Garamond";
+  letter-spacing: .08em;
   text-transform: uppercase;
   transition: color .25s, text-shadow .25s;
 }
@@ -246,6 +246,40 @@ a { color: inherit; }
 .story-timeline span { color: var(--cyan); font: 600 11px "Oswald"; }
 .story-timeline h3 { margin: 30px 0 10px; color: white; font: 600 28px "Cormorant Garamond"; }
 .story-timeline p { color: #a6a7bd; font: 600 15px/1.7 "Cormorant Garamond"; }
+.sicily-page { padding-top: 94px; background: radial-gradient(ellipse at 85% 15%, rgba(255,47,121,.08), transparent 34%), #09091c; }
+.sicily-page .sicily-journey { margin: 0; padding: 80px clamp(24px, 7vw, 112px) 100px; border: 0; background: transparent; }
+.sicily-journey { margin-top: 100px; padding: 70px clamp(24px, 5vw, 72px); border: 1px solid rgba(66,186,255,.14); background: radial-gradient(ellipse at 85% 15%, rgba(255,47,121,.1), transparent 34%), #0b0c20; }
+.sicily-heading { max-width: 700px; margin-bottom: 38px; }
+.sicily-heading > p, .sicily-guide-copy > span, .sicily-stop > span { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .18em; text-transform: uppercase; }
+.sicily-heading h2 { margin: 16px 0; color: white; font: 600 clamp(48px, 6vw, 76px)/.88 "Oswald"; letter-spacing: -.04em; }
+.sicily-heading > span { color: #a6a7bd; font: 600 17px/1.7 "Cormorant Garamond"; }
+.sicily-guide { display: grid; grid-template-columns: 1fr 1fr; min-height: 390px; border: 1px solid rgba(66,186,255,.15); background: rgba(5,6,17,.4); }
+.sicily-guide-image { min-height: 390px; position: relative; overflow: hidden; }
+.sicily-guide-image img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; object-position: center; filter: saturate(.72) contrast(1.08); }
+.sicily-image-placeholder { position: absolute; inset: 0; display: grid; place-items: center; padding: 30px; border: 1px dashed rgba(66,186,255,.24); color: #9295ad; font: 600 10px "Oswald"; letter-spacing: .14em; text-align: center; text-transform: uppercase; }
+.sicily-guide-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(28px, 5vw, 58px); }
+.sicily-guide-copy h3 { margin: 16px 0 6px; color: white; font: 600 clamp(38px, 4vw, 56px)/.95 "Cormorant Garamond"; }
+.sicily-guide-copy > small { color: var(--cyan); font: 600 9px "Oswald"; letter-spacing: .12em; text-transform: uppercase; }
+.sicily-guide-copy p { margin: 22px 0 0; color: #b6b8c9; font: 600 17px/1.75 "Cormorant Garamond"; }
+.sicily-stops { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+.sicily-stop { min-height: 205px; padding: 24px; border: 1px solid rgba(66,186,255,.12); background: rgba(255,255,255,.025); }
+.sicily-stop > span { color: var(--cyan); font-size: 8px; }
+.sicily-stop h3 { margin: 18px 0 8px; color: white; font: 600 25px "Cormorant Garamond"; }
+.sicily-stop p { margin: 0; color: #a6a7bd; font: 600 14px/1.65 "Cormorant Garamond"; }
+.sicily-people { margin-top: 72px; padding-top: 32px; border-top: 1px solid rgba(66,186,255,.14); }
+.sicily-people-heading { margin-bottom: 26px; }
+.sicily-people-heading p { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .18em; text-transform: uppercase; }
+.sicily-people-heading h3 { margin: 12px 0 0; color: white; font: 600 clamp(30px, 4vw, 46px)/1 "Cormorant Garamond"; }
+.sicily-people-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.sicily-person { overflow: hidden; border: 1px solid rgba(66,186,255,.12); background: rgba(255,255,255,.025); }
+.sicily-person-image { height: 230px; position: relative; display: grid; place-items: center; overflow: hidden; border-bottom: 1px solid rgba(66,186,255,.12); background: linear-gradient(145deg, #15172e, #0b0c1e); }
+.sicily-person-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; }
+.sicily-person-image span { padding: 20px; color: #9295ad; font: 600 9px "Oswald"; letter-spacing: .12em; text-align: center; text-transform: uppercase; }
+.sicily-person-copy { padding: 24px; }
+.sicily-person-copy > span { color: var(--cyan); font: 600 8px "Oswald"; letter-spacing: .14em; text-transform: uppercase; }
+.sicily-person h4 { margin: 14px 0 4px; color: white; font: 600 27px "Cormorant Garamond"; }
+.sicily-person-copy > small { color: #9295ad; font: 500 8px "Oswald"; letter-spacing: .12em; text-transform: uppercase; }
+.sicily-person p { margin: 16px 0 0; color: #a6a7bd; font: 600 15px/1.7 "Cormorant Garamond"; }
 .story-scenes { margin-top: 100px; padding-top: 36px; border-top: 1px solid rgba(66,186,255,.14); }
 .story-scenes .section-heading { margin-bottom: 42px; }
 .story-scenes .section-heading h2 { max-width: 760px; font-size: clamp(48px, 6vw, 78px); line-height: .9; }
@@ -275,6 +309,26 @@ a { color: inherit; }
 .conversation-heading h3 { margin: 18px 0 0; color: white; font: 600 clamp(30px, 3.5vw, 44px)/1 "Cormorant Garamond"; }
 .bonasera-transcript { margin: 30px 0 16px; padding-left: 22px; border-left: 1px solid var(--cyan); color: #e6e7f2; font: 600 18px/1.8 "Cormorant Garamond"; }
 .bonasera-copy cite { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .14em; text-transform: uppercase; }
+.family-voices { margin-top: 100px; }
+.family-voices-heading { max-width: 760px; margin-bottom: 36px; }
+.family-voices-heading p { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .2em; text-transform: uppercase; }
+.family-voices-heading h2 { margin: 16px 0 0; color: white; font: 600 clamp(42px, 5.5vw, 72px)/.9 "Oswald"; letter-spacing: -.04em; }
+.family-voice-list { display: grid; gap: 16px; }
+.family-voice { display: grid; grid-template-columns: .8fr 1.2fr; min-height: 390px; overflow: hidden; border: 1px solid rgba(66,186,255,.14); background: linear-gradient(145deg, #14162d, #0a0b1c); }
+.family-voice.reverse { direction: rtl; }
+.family-voice.reverse .family-voice-copy { direction: ltr; }
+.family-voice-image { min-height: 390px; position: relative; overflow: hidden; background: #10142e; }
+.family-voice-image img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; object-position: center 22%; filter: saturate(.76) contrast(1.08); transition: transform .8s; }
+.family-voice:hover .family-voice-image img { transform: scale(1.035); }
+.family-voice-placeholder { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; color: #9295ad; font: 600 18px "Cormorant Garamond"; text-align: center; }
+.family-voice-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(28px, 5vw, 60px); }
+.family-voice-copy > span { color: var(--cyan); font: 600 9px "Oswald"; letter-spacing: .15em; text-transform: uppercase; }
+.family-voice-copy h3 { margin: 16px 0 5px; color: white; font: 600 clamp(32px, 4vw, 48px)/.95 "Cormorant Garamond"; }
+.family-voice-copy > small { color: #9295ad; font: 500 8px "Oswald"; letter-spacing: .12em; text-transform: uppercase; }
+.family-voice-copy p { margin: 22px 0 0; color: #c1c2d0; font: 600 17px/1.75 "Cormorant Garamond"; }
+.family-voice-copy .family-voice-note { margin-top: 12px; color: #8588a1; font-style: italic; letter-spacing: 0; text-transform: none; }
+.family-voice-copy blockquote { margin: 22px 0 0; padding-left: 18px; border-left: 1px solid var(--pink); color: #ff8bb5; font: italic 600 19px/1.4 "Cormorant Garamond"; }
+.family-voice-copy blockquote cite { display: block; margin-top: 8px; color: #a6a7bd; font: 600 8px "Oswald"; letter-spacing: .12em; text-transform: uppercase; }
 .don-quote-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
 .don-quote { min-height: 230px; display: flex; flex-direction: column; align-items: flex-start; padding: 26px; border: 1px solid rgba(66,186,255,.13); background: rgba(255,255,255,.025); }
 .don-quote > span { color: var(--cyan); font: 600 8px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
@@ -454,12 +508,17 @@ a { color: inherit; }
   .hero-meta { display: none; }
   .section-heading, .wide-heading { grid-template-columns: 1fr; }
   .story-grid, .family-layout, .legacy-grid { grid-template-columns: 1fr; }
+  .sicily-guide { grid-template-columns: 1fr; }
+  .sicily-guide-image { min-height: 360px; }
+  .sicily-stops { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .story-card { height: 520px; }
   .story-timeline, .family-cards, .family-dynamics-grid { grid-template-columns: 1fr; }
   .story-scene-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .story-scene:last-child { grid-column: 1 / -1; width: calc(50% - 9px); justify-self: center; }
   .bonasera-conversation { grid-template-columns: 1fr; }
   .bonasera-portrait { min-height: 420px; }
+  .family-voice, .family-voice.reverse { grid-template-columns: 1fr; direction: ltr; }
+  .family-voice-image { min-height: 360px; }
   .don-quote-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .home-circle { grid-template-columns: 1fr; min-height: 420px; }
   .portrait-chapter { grid-template-columns: 1fr; }
@@ -481,12 +540,18 @@ a { color: inherit; }
 
 @media (max-width: 600px) {
   .nav { height: 72px; }
+  .sicily-page { padding-top: 72px; }
+  .sicily-page .sicily-journey { padding: 42px 24px 70px; }
+  .sicily-page .sicily-journey { padding: 42px 24px 70px; }
   .hero-frame { align-items: flex-end; padding-bottom: 100px; }
   .hero-backdrop { background-position: 62% center; }
   .hero-copy { width: 100%; }
   .hero h1 { font-size: clamp(66px, 20vw, 90px); }
   .hero-actions { align-items: flex-start; flex-direction: column; }
   .story { padding: 110px 24px 0; }
+  .sicily-journey { margin-top: 70px; padding: 42px 20px; }
+  .sicily-guide-image { min-height: 280px; }
+  .sicily-stops, .sicily-people-list { grid-template-columns: 1fr; }
   .section-heading h2 { font-size: 52px; }
   .story-scene-list { grid-template-columns: 1fr; }
   .story-scene:nth-child(2) { margin-top: 0; }

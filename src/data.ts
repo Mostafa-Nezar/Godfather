@@ -89,7 +89,7 @@ export const familyMembers: Person[] = [
     name: "Santino Sonny Corleone",
     actor: "James Caan",
     role: "The Eldest Son · Underboss",
-    image: castImages.sonny,
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUtAHcL53scBW55_Wi-sQntcY89us9stPsl1aPuv1w0A&s=10",
     imageAlt: "James Caan as Sonny Corleone",
     imageNote: "The supplied Alamy image also includes Carlo Rizzi.",
     description:
@@ -138,7 +138,7 @@ export const familyMembers: Person[] = [
     image: castImages.clemenza,
     imageAlt: "Richard Castellano as Peter Clemenza",
     description:
-      "One of Vito's oldest allies and a senior captain in the organization. Clemenza is both a mentor and a practical operator who understands the family's traditions.",
+      "Hey poly Let me have some wyne ,  Poly !!! More wyne",
     quote: "Leave the gun. Take the cannoli.",
     quoteBy: "Peter Clemenza",
   },
@@ -177,7 +177,7 @@ export const familyMembers: Person[] = [
     name: "Kay Adams",
     actor: "Diane Keaton",
     role: "Michael's Partner",
-    image: castImages.kay,
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQueY9u8-rk0cq67uAdG2Awnj_wPxnvtUGWFUp8nkViaw&s=10",
     imageAlt: "Diane Keaton as Kay Adams with Michael Corleone",
     imageNote: "The supplied image includes both Kay and Michael.",
     description:

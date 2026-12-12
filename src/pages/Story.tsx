@@ -181,6 +181,51 @@ export default function Story() {
           </div>
         </Reveal>
 
+        <section className="family-voices">
+          <Reveal className="family-voices-heading">
+            <p>THE CORLEONE CIRCLE</p>
+            <h2>Every member has a story to tell.</h2>
+          </Reveal>
+
+          <div className="family-voice-list">
+            {familyMembers.slice(1).map((person, index) => (
+              <Reveal
+                className={`family-voice ${index % 2 === 1 ? "reverse" : ""}`}
+                key={person.name}
+              >
+                <div className="family-voice-image">
+                  {person.image ? (
+                    <img
+                      src={person.image}
+                      alt={person.imageAlt || person.name}
+                      loading="lazy"
+                    />
+                  ) : (
+                    <div className="family-voice-placeholder" role="img" aria-label={`${person.name} portrait unavailable`}>
+                      {person.name}
+                    </div>
+                  )}
+                </div>
+                <div className="family-voice-copy">
+                  <span>{person.role}</span>
+                  <h3>{person.name}</h3>
+                  <small>Portrayed by {person.actor}</small>
+                  <p>{person.description}</p>
+                  {person.imageNote && (
+                    <small className="family-voice-note">{person.imageNote}</small>
+                  )}
+                  {person.quote && !person.description.includes(person.quote) && (
+                    <blockquote>
+                      “{person.quote}”
+                      {person.quoteBy && <cite>— {person.quoteBy}</cite>}
+                    </blockquote>
+                  )}
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </section>
+
         <div className="don-quote-grid">
           {donVitoQuotes.map((quote, index) => (
             <Reveal className="don-quote" key={quote.text}>
