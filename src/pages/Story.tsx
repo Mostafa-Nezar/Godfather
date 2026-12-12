@@ -3,10 +3,23 @@ import { Reveal } from "../components";
 import {
   characterQuotes,
   FredoMoment,
+  familyMembers,
   MoeScene,
   Poster,
   SollozzoScene,
 } from "../data";
+
+function getDonVito() {
+  const person = familyMembers.find(
+    (member) => member.name === "Don Vito Corleone",
+  );
+  if (!person || !person.image) {
+    throw new Error("Don Vito Corleone must have an image in familyMembers.");
+  }
+  return { ...person, image: person.image };
+}
+
+const donVito = getDonVito();
 
 const donVitoQuotes = Object.values(characterQuotes).filter(
   (quote, index, quotes) =>
@@ -148,29 +161,23 @@ export default function Story() {
         </Reveal>
 
         <Reveal className="bonasera-conversation">
-          <div className="conversation-heading">
-            <span>THE OPENING CONVERSATION</span>
-            <h3>Bonasera asks for justice.</h3>
+          <div className="bonasera-portrait">
+            <img
+              src={donVito.image}
+              alt={donVito.imageAlt || donVito.name}
+              loading="lazy"
+            />
+            <span>Don Vito Corleone · The Godfather (1972)</span>
           </div>
-          <div className="conversation-lines">
-            <blockquote className="conversation-line bonasera-line">
-              <span>Amerigo Bonasera</span>
-              <p>“I believe in America.”</p>
+          <div className="bonasera-copy">
+            <div className="conversation-heading">
+              <span>THE OPENING CONVERSATION</span>
+              <h3>Bonasera asks for justice.</h3>
+            </div>
+            <blockquote className="bonasera-transcript">
+              {donVito.description}
             </blockquote>
-            <blockquote className="conversation-line vito-line">
-              <span>Don Vito Corleone</span>
-              <p>
-                “You never came to me as a friend. You don't even think to
-                call me Godfather.”
-              </p>
-            </blockquote>
-            <blockquote className="conversation-line vito-line">
-              <span>Don Vito Corleone</span>
-              <p>
-                “Someday, and that day may never come, I'll call upon you to
-                do a service for me.”
-              </p>
-            </blockquote>
+            <cite>— Don Vito Corleone</cite>
           </div>
         </Reveal>
 

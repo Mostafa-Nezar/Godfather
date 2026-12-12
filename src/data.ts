@@ -66,7 +66,7 @@ export const familyMembers: Person[] = [
     name: "Don Vito Corleone",
     actor: "Marlon Brando",
     role: "The Godfather · Head of the Family",
-    image: castImages.vito,
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQncwFaEXZdysnHNNiBp6bhEQMk6WIawsrgmiw7k-RqRg&s=10",
     imageAlt: "The Godfather original theatrical poster featuring Vito Corleone",
     imageNote: "Original film poster — Vito is the central figure.",
     description:
