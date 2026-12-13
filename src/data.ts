@@ -1,6 +1,6 @@
 export const Poster = "/Neon%20Noir%20Mafia%20Poster.png";
 export const Scene = "/Neon%20Godfather%20Noir%20Scene.png";
-export const FredoMoment = "/but%20dont%20ever%20take%20side%20agnaist%20family%20agaain.png";
+export const FredoMoment = "image.png";
 export const MoeScene = "/micheal%20looks%20to%20moe%20green.png";
 export const SollozzoScene = "/micheal%20looks%20to%20solouzzo.png";
 export const PartTwoPoster = "/godfather%202%20poster%20.jpeg";

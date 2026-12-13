@@ -1,16 +1,16 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Oswald:wght@400;500;600;700&display=swap");
+﻿@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap");
 
 :root {
-  --void: #050611;
-  --ink: #09091c;
-  --navy: #10142e;
-  --pink: #ff2f79;
-  --hot: #ff4a9d;
-  --violet: #9e4cff;
-  --cyan: #42baff;
-  --blue: #168cff;
-  --paper: #ebeaf5;
-  --muted: #a6a5b8;
+  --void: #0c0908;
+  --ink: #140f0d;
+  --navy: #1d1512;
+  --pink: #c9a45c;
+  --hot: #e3c47e;
+  --violet: #7a1c1c;
+  --cyan: #c9a45c;
+  --blue: #9b2626;
+  --paper: #f2eadc;
+  --muted: #a89b88;
 }
 
 * { box-sizing: border-box; }
@@ -45,17 +45,17 @@ a { color: inherit; }
   align-items: center;
   padding: 0 clamp(22px, 5vw, 82px);
   color: white;
-  border-bottom: 1px solid rgba(95,177,255,.13);
-  background: linear-gradient(180deg, rgba(5,6,17,.72), transparent);
+  border-bottom: 1px solid rgba(201,164,92,.13);
+  background: linear-gradient(180deg, rgba(12,9,8,.72), transparent);
   transition: .35s;
 }
 .nav.fixed {
   position: fixed;
   height: 74px;
-  background: rgba(7,7,24,.92);
+  background: rgba(14,10,9,.92);
   backdrop-filter: blur(18px);
-  border-bottom-color: rgba(66,186,255,.16);
-  box-shadow: 0 14px 45px rgba(0,0,0,.32), 0 1px 0 rgba(255,47,121,.08);
+  border-bottom-color: rgba(201,164,92,.16);
+  box-shadow: 0 14px 45px rgba(0,0,0,.32), 0 1px 0 rgba(201,164,92,.08);
 }
 .brand {
   justify-self: start;
@@ -64,7 +64,7 @@ a { color: inherit; }
   direction: ltr;
   text-decoration: none;
   line-height: .82;
-  filter: drop-shadow(0 0 12px rgba(255,47,121,.18));
+  filter: drop-shadow(0 0 12px rgba(201,164,92,.18));
 }
 .brand span { color: var(--pink); font: italic 600 10px "Cormorant Garamond"; letter-spacing: .42em; }
 .brand strong { margin-top: 5px; font: 700 24px "Cormorant Garamond"; letter-spacing: .1em; }
@@ -89,16 +89,16 @@ a { color: inherit; }
   box-shadow: 0 0 12px var(--pink);
   transition: width .25s;
 }
-.nav nav a:hover, .nav nav a.active { color: white; text-shadow: 0 0 16px rgba(66,186,255,.28); }
+.nav nav a:hover, .nav nav a.active { color: white; text-shadow: 0 0 16px rgba(201,164,92,.28); }
 .nav nav a.active::after { width: 100%; }
 .menu-button {
   justify-self: end;
   width: 44px;
   height: 44px;
   display: none;
-  border: 1px solid rgba(66,186,255,.42);
+  border: 1px solid rgba(201,164,92,.42);
   border-radius: 50%;
-  background: rgba(9,9,28,.4);
+  background: rgba(20,15,13,.4);
   color: white;
   place-content: center;
   gap: 6px;
@@ -115,8 +115,8 @@ a { color: inherit; }
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(5,6,17,.98) 0%, rgba(5,6,17,.82) 36%, rgba(5,6,17,.12) 75%, rgba(5,6,17,.52)),
-    radial-gradient(circle at 72% 48%, rgba(255,47,121,.16), transparent 22%),
+    linear-gradient(90deg, rgba(12,9,8,.98) 0%, rgba(12,9,8,.82) 36%, rgba(12,9,8,.12) 75%, rgba(12,9,8,.52)),
+    radial-gradient(circle at 72% 48%, rgba(201,164,92,.16), transparent 22%),
     url("/Neon%20Noir%20Godfather%20Portrait.png") 67% 34% / cover no-repeat;
   transform: scale(1.04);
   animation: heroReveal 1.7s cubic-bezier(.2,.75,.2,1) forwards;
@@ -128,7 +128,7 @@ a { color: inherit; }
   inset: 0;
   background:
     linear-gradient(135deg, transparent 55%, rgba(31,139,255,.16)),
-    repeating-linear-gradient(90deg, transparent 0 7.8%, rgba(66,186,255,.018) 7.9%);
+    repeating-linear-gradient(90deg, transparent 0 7.8%, rgba(201,164,92,.018) 7.9%);
   mix-blend-mode: screen;
 }
 .hero-frame {
@@ -145,7 +145,7 @@ a { color: inherit; }
   align-items: center;
   gap: 12px;
   color: #f0649a;
-  font: 600 10px "Oswald";
+  font: 600 10px "Cinzel";
   letter-spacing: .28em;
   text-transform: uppercase;
   margin: 0 0 22px;
@@ -153,7 +153,7 @@ a { color: inherit; }
 .eyebrow::before { content: ""; width: 44px; height: 1px; background: linear-gradient(90deg, var(--pink), var(--cyan)); box-shadow: 0 0 12px var(--pink); }
 .hero h1 {
   margin: 0;
-  font: 600 clamp(82px, 9vw, 138px)/.68 "Oswald";
+  font: 600 clamp(82px, 9vw, 138px)/.68 "Cinzel";
   letter-spacing: -.055em;
   text-transform: uppercase;
 }
@@ -162,7 +162,7 @@ a { color: inherit; }
   display: block;
   color: transparent;
   -webkit-text-stroke: 1.5px #bb78ff;
-  filter: drop-shadow(0 0 22px rgba(255,47,121,.24));
+  filter: drop-shadow(0 0 22px rgba(201,164,92,.24));
 }
 .hero-text {
   width: 470px;
@@ -181,13 +181,13 @@ a { color: inherit; }
   background: linear-gradient(135deg, var(--pink), #a62db9);
   color: white;
   text-decoration: none;
-  font: 600 11px "Oswald";
+  font: 600 11px "Cinzel";
   letter-spacing: .09em;
   text-transform: uppercase;
-  box-shadow: 0 18px 45px rgba(255,47,121,.19);
+  box-shadow: 0 18px 45px rgba(201,164,92,.19);
   transition: .25s;
 }
-.primary-button:hover { transform: translateY(-4px); box-shadow: 0 22px 55px rgba(255,47,121,.32), 0 0 24px rgba(66,186,255,.12); }
+.primary-button:hover { transform: translateY(-4px); box-shadow: 0 22px 55px rgba(201,164,92,.32), 0 0 24px rgba(201,164,92,.12); }
 .play-button {
   border: 0;
   background: transparent;
@@ -195,12 +195,12 @@ a { color: inherit; }
   display: flex;
   align-items: center;
   gap: 12px;
-  font: 600 10px "Oswald";
+  font: 600 10px "Cinzel";
   letter-spacing: .1em;
   text-transform: uppercase;
   cursor: pointer;
 }
-.play-icon { width: 44px; height: 44px; border: 1px solid rgba(66,186,255,.48); border-radius: 50%; position: relative; box-shadow: inset 0 0 18px rgba(66,186,255,.06); }
+.play-icon { width: 44px; height: 44px; border: 1px solid rgba(201,164,92,.48); border-radius: 50%; position: relative; box-shadow: inset 0 0 18px rgba(201,164,92,.06); }
 .play-icon::after { content: ""; position: absolute; left: 18px; top: 14px; border-left: 9px solid white; border-top: 7px solid transparent; border-bottom: 7px solid transparent; }
 .hero-mark, .hero-index { display: none; }
 .hero-meta {
@@ -213,8 +213,8 @@ a { color: inherit; }
   gap: 30px;
   direction: ltr;
 }
-.hero-meta div { padding-left: 16px; border-left: 1px solid rgba(66,186,255,.18); }
-.hero-meta span { display: block; color: #85879f; font: 600 8px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
+.hero-meta div { padding-left: 16px; border-left: 1px solid rgba(201,164,92,.18); }
+.hero-meta span { display: block; color: #85879f; font: 600 8px "Cinzel"; letter-spacing: .16em; text-transform: uppercase; }
 .hero-meta strong { display: block; margin-top: 5px; color: #dadcea; font: 600 13px "Cormorant Garamond"; }
 .scroll-cue { display: none; }
 
@@ -224,97 +224,97 @@ a { color: inherit; }
 @keyframes pageEnter { from { opacity: 0; transform: translateY(10px); } }
 
 .story { background: linear-gradient(145deg, #09091c, #10142e 70%, #09091c); color: var(--paper); padding: 140px clamp(24px, 7vw, 112px) 0; }
-.section-heading { display: grid; grid-template-columns: 1fr 2.2fr; align-items: end; border-bottom: 1px solid rgba(66,186,255,.13); margin-bottom: 62px; }
-.section-heading p { align-self: start; color: var(--hot); font: 600 10px "Oswald"; letter-spacing: .18em; text-transform: uppercase; }
-.section-heading h2 { margin: 0 0 30px; color: white; font: 600 clamp(58px, 7vw, 96px)/.82 "Oswald"; letter-spacing: -.04em; }
+.section-heading { display: grid; grid-template-columns: 1fr 2.2fr; align-items: end; border-bottom: 1px solid rgba(201,164,92,.13); margin-bottom: 62px; }
+.section-heading p { align-self: start; color: var(--hot); font: 600 10px "Cinzel"; letter-spacing: .18em; text-transform: uppercase; }
+.section-heading h2 { margin: 0 0 30px; color: white; font: 600 clamp(58px, 7vw, 96px)/.82 "Cinzel"; letter-spacing: -.04em; }
 .story-grid { display: grid; grid-template-columns: .82fr 1.18fr; gap: clamp(50px, 8vw, 120px); align-items: center; }
-.story-card { height: 620px; position: relative; padding: 16px; border: 1px solid rgba(66,186,255,.24); box-shadow: 0 28px 80px rgba(0,0,0,.32), 0 0 44px rgba(255,47,121,.05); }
+.story-card { height: 620px; position: relative; padding: 16px; border: 1px solid rgba(201,164,92,.24); box-shadow: 0 28px 80px rgba(0,0,0,.32), 0 0 44px rgba(201,164,92,.05); }
 .story-card img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; filter: saturate(.9) contrast(1.08); }
-.card-shade { position: absolute; inset: 16px; background: linear-gradient(0deg, rgba(5,6,17,.62), transparent 48%); }
-.card-number { position: absolute; left: 32px; bottom: 30px; color: #e8eaff; font: 600 9px "Oswald"; letter-spacing: .18em; }
+.card-shade { position: absolute; inset: 16px; background: linear-gradient(0deg, rgba(12,9,8,.62), transparent 48%); }
+.card-number { position: absolute; left: 32px; bottom: 30px; color: #e8eaff; font: 600 9px "Cinzel"; letter-spacing: .18em; }
 .story-copy { max-width: 560px; }
-.quote-mark { color: var(--pink); font: 700 90px "Cormorant Garamond"; line-height: .45; text-shadow: 0 0 24px rgba(255,47,121,.22); }
+.quote-mark { color: var(--pink); font: 700 90px "Cormorant Garamond"; line-height: .45; text-shadow: 0 0 24px rgba(201,164,92,.22); }
 .story-copy blockquote { margin: 22px 0 18px; color: white; font: 600 clamp(38px, 4vw, 58px)/1 "Cormorant Garamond"; }
 .story-copy > p { max-width: 500px; color: #aaaabe; font: 600 17px/1.7 "Cormorant Garamond"; }
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 38px; border-top: 1px solid rgba(66,186,255,.15); border-bottom: 1px solid rgba(66,186,255,.15); direction: ltr; }
-.stats div { display: flex; flex-direction: column; padding: 22px 24px; border-right: 1px solid rgba(66,186,255,.15); }
-.stats strong { color: white; font: 600 30px "Oswald"; }
-.stats span { color: #8588a1; font: 600 8px "Oswald"; letter-spacing: .12em; text-transform: uppercase; }
-.inline-link { display: inline-flex; gap: 18px; margin-top: 30px; color: #ff66a5; text-decoration: none; font: 600 10px "Oswald"; letter-spacing: .12em; text-transform: uppercase; }
-.story-timeline { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 110px; border-top: 1px solid rgba(66,186,255,.15); }
-.story-timeline > div { min-height: 250px; padding: 32px; border-right: 1px solid rgba(66,186,255,.15); background: rgba(255,255,255,.012); }
-.story-timeline span { color: var(--cyan); font: 600 11px "Oswald"; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 38px; border-top: 1px solid rgba(201,164,92,.15); border-bottom: 1px solid rgba(201,164,92,.15); direction: ltr; }
+.stats div { display: flex; flex-direction: column; padding: 22px 24px; border-right: 1px solid rgba(201,164,92,.15); }
+.stats strong { color: white; font: 600 30px "Cinzel"; }
+.stats span { color: #8588a1; font: 600 8px "Cinzel"; letter-spacing: .12em; text-transform: uppercase; }
+.inline-link { display: inline-flex; gap: 18px; margin-top: 30px; color: #ff66a5; text-decoration: none; font: 600 10px "Cinzel"; letter-spacing: .12em; text-transform: uppercase; }
+.story-timeline { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 110px; border-top: 1px solid rgba(201,164,92,.15); }
+.story-timeline > div { min-height: 250px; padding: 32px; border-right: 1px solid rgba(201,164,92,.15); background: rgba(255,255,255,.012); }
+.story-timeline span { color: var(--cyan); font: 600 11px "Cinzel"; }
 .story-timeline h3 { margin: 30px 0 10px; color: white; font: 600 28px "Cormorant Garamond"; }
 .story-timeline p { color: #a6a7bd; font: 600 15px/1.7 "Cormorant Garamond"; }
-.sicily-page { padding-top: 94px; background: radial-gradient(ellipse at 85% 15%, rgba(255,47,121,.08), transparent 34%), #09091c; }
+.sicily-page { padding-top: 94px; background: radial-gradient(ellipse at 85% 15%, rgba(201,164,92,.08), transparent 34%), #09091c; }
 .sicily-page .sicily-journey { margin: 0; padding: 80px clamp(24px, 7vw, 112px) 100px; border: 0; background: transparent; }
-.sicily-journey { margin-top: 100px; padding: 70px clamp(24px, 5vw, 72px); border: 1px solid rgba(66,186,255,.14); background: radial-gradient(ellipse at 85% 15%, rgba(255,47,121,.1), transparent 34%), #0b0c20; }
+.sicily-journey { margin-top: 100px; padding: 70px clamp(24px, 5vw, 72px); border: 1px solid rgba(201,164,92,.14); background: radial-gradient(ellipse at 85% 15%, rgba(201,164,92,.1), transparent 34%), #0b0c20; }
 .sicily-heading { max-width: 700px; margin-bottom: 38px; }
-.sicily-heading > p, .sicily-guide-copy > span, .sicily-stop > span { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .18em; text-transform: uppercase; }
-.sicily-heading h2 { margin: 16px 0; color: white; font: 600 clamp(48px, 6vw, 76px)/.88 "Oswald"; letter-spacing: -.04em; }
+.sicily-heading > p, .sicily-guide-copy > span, .sicily-stop > span { color: var(--hot); font: 600 9px "Cinzel"; letter-spacing: .18em; text-transform: uppercase; }
+.sicily-heading h2 { margin: 16px 0; color: white; font: 600 clamp(48px, 6vw, 76px)/.88 "Cinzel"; letter-spacing: -.04em; }
 .sicily-heading > span { color: #a6a7bd; font: 600 17px/1.7 "Cormorant Garamond"; }
-.sicily-guide { display: grid; grid-template-columns: 1fr 1fr; min-height: 390px; border: 1px solid rgba(66,186,255,.15); background: rgba(5,6,17,.4); }
+.sicily-guide { display: grid; grid-template-columns: 1fr 1fr; min-height: 390px; border: 1px solid rgba(201,164,92,.15); background: rgba(12,9,8,.4); }
 .sicily-guide-image { min-height: 390px; position: relative; overflow: hidden; }
 .sicily-guide-image img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; object-position: center; filter: saturate(.72) contrast(1.08); }
-.sicily-image-placeholder { position: absolute; inset: 0; display: grid; place-items: center; padding: 30px; border: 1px dashed rgba(66,186,255,.24); color: #9295ad; font: 600 10px "Oswald"; letter-spacing: .14em; text-align: center; text-transform: uppercase; }
+.sicily-image-placeholder { position: absolute; inset: 0; display: grid; place-items: center; padding: 30px; border: 1px dashed rgba(201,164,92,.24); color: #9295ad; font: 600 10px "Cinzel"; letter-spacing: .14em; text-align: center; text-transform: uppercase; }
 .sicily-guide-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(28px, 5vw, 58px); }
 .sicily-guide-copy h3 { margin: 16px 0 6px; color: white; font: 600 clamp(38px, 4vw, 56px)/.95 "Cormorant Garamond"; }
-.sicily-guide-copy > small { color: var(--cyan); font: 600 9px "Oswald"; letter-spacing: .12em; text-transform: uppercase; }
+.sicily-guide-copy > small { color: var(--cyan); font: 600 9px "Cinzel"; letter-spacing: .12em; text-transform: uppercase; }
 .sicily-guide-copy p { margin: 22px 0 0; color: #b6b8c9; font: 600 17px/1.75 "Cormorant Garamond"; }
 .sicily-stops { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
-.sicily-stop { min-height: 205px; padding: 24px; border: 1px solid rgba(66,186,255,.12); background: rgba(255,255,255,.025); }
+.sicily-stop { min-height: 205px; padding: 24px; border: 1px solid rgba(201,164,92,.12); background: rgba(255,255,255,.025); }
 .sicily-stop > span { color: var(--cyan); font-size: 8px; }
 .sicily-stop h3 { margin: 18px 0 8px; color: white; font: 600 25px "Cormorant Garamond"; }
 .sicily-stop p { margin: 0; color: #a6a7bd; font: 600 14px/1.65 "Cormorant Garamond"; }
-.sicily-people { margin-top: 72px; padding-top: 32px; border-top: 1px solid rgba(66,186,255,.14); }
+.sicily-people { margin-top: 72px; padding-top: 32px; border-top: 1px solid rgba(201,164,92,.14); }
 .sicily-people-heading { margin-bottom: 26px; }
-.sicily-people-heading p { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .18em; text-transform: uppercase; }
+.sicily-people-heading p { color: var(--hot); font: 600 9px "Cinzel"; letter-spacing: .18em; text-transform: uppercase; }
 .sicily-people-heading h3 { margin: 12px 0 0; color: white; font: 600 clamp(30px, 4vw, 46px)/1 "Cormorant Garamond"; }
 .sicily-people-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.sicily-person { overflow: hidden; border: 1px solid rgba(66,186,255,.12); background: rgba(255,255,255,.025); }
-.sicily-person-image { height: 230px; position: relative; display: grid; place-items: center; overflow: hidden; border-bottom: 1px solid rgba(66,186,255,.12); background: linear-gradient(145deg, #15172e, #0b0c1e); }
+.sicily-person { overflow: hidden; border: 1px solid rgba(201,164,92,.12); background: rgba(255,255,255,.025); }
+.sicily-person-image { height: 230px; position: relative; display: grid; place-items: center; overflow: hidden; border-bottom: 1px solid rgba(201,164,92,.12); background: linear-gradient(145deg, #15172e, #0b0c1e); }
 .sicily-person-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; }
-.sicily-person-image span { padding: 20px; color: #9295ad; font: 600 9px "Oswald"; letter-spacing: .12em; text-align: center; text-transform: uppercase; }
+.sicily-person-image span { padding: 20px; color: #9295ad; font: 600 9px "Cinzel"; letter-spacing: .12em; text-align: center; text-transform: uppercase; }
 .sicily-person-copy { padding: 24px; }
-.sicily-person-copy > span { color: var(--cyan); font: 600 8px "Oswald"; letter-spacing: .14em; text-transform: uppercase; }
+.sicily-person-copy > span { color: var(--cyan); font: 600 8px "Cinzel"; letter-spacing: .14em; text-transform: uppercase; }
 .sicily-person h4 { margin: 14px 0 4px; color: white; font: 600 27px "Cormorant Garamond"; }
-.sicily-person-copy > small { color: #9295ad; font: 500 8px "Oswald"; letter-spacing: .12em; text-transform: uppercase; }
+.sicily-person-copy > small { color: #9295ad; font: 500 8px "Cinzel"; letter-spacing: .12em; text-transform: uppercase; }
 .sicily-person p { margin: 16px 0 0; color: #a6a7bd; font: 600 15px/1.7 "Cormorant Garamond"; }
-.story-scenes { margin-top: 100px; padding-top: 36px; border-top: 1px solid rgba(66,186,255,.14); }
+.story-scenes { margin-top: 100px; padding-top: 36px; border-top: 1px solid rgba(201,164,92,.14); }
 .story-scenes .section-heading { margin-bottom: 42px; }
 .story-scenes .section-heading h2 { max-width: 760px; font-size: clamp(48px, 6vw, 78px); line-height: .9; }
 .story-scene-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: start; }
-.story-scene { overflow: hidden; border: 1px solid rgba(66,186,255,.15); background: linear-gradient(160deg, #15172e, #0b0c1e 72%); }
+.story-scene { overflow: hidden; border: 1px solid rgba(201,164,92,.15); background: linear-gradient(160deg, #15172e, #0b0c1e 72%); }
 .story-scene:nth-child(2) { margin-top: 42px; }
 .story-scene-image { height: 300px; position: relative; overflow: hidden; background: #10142e; }
-.story-scene-image::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(0deg, rgba(5,6,17,.68), transparent); }
+.story-scene-image::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(0deg, rgba(12,9,8,.68), transparent); }
 .story-scene-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; filter: saturate(.78) contrast(1.08); transition: transform .8s, filter .5s; }
 .story-scene:hover .story-scene-image img { transform: scale(1.04); filter: saturate(.95) contrast(1.05); }
-.story-scene-image > span { position: absolute; z-index: 1; left: 20px; bottom: 17px; color: white; font: 600 11px "Oswald"; letter-spacing: .14em; }
+.story-scene-image > span { position: absolute; z-index: 1; left: 20px; bottom: 17px; color: white; font: 600 11px "Cinzel"; letter-spacing: .14em; }
 .story-scene-copy { min-height: 260px; padding: 26px; }
-.story-scene-copy > span { color: var(--cyan); font: 600 9px "Oswald"; letter-spacing: .15em; text-transform: uppercase; }
+.story-scene-copy > span { color: var(--cyan); font: 600 9px "Cinzel"; letter-spacing: .15em; text-transform: uppercase; }
 .story-scene-copy h3 { margin: 18px 0 12px; color: white; font: 600 30px/1 "Cormorant Garamond"; }
 .story-scene-copy p { margin: 0; color: #a6a7bd; font: 600 15px/1.7 "Cormorant Garamond"; }
-.don-words { margin: 90px calc(clamp(24px, 7vw, 112px) * -1) 0; padding: 100px clamp(24px, 7vw, 112px); background: radial-gradient(ellipse at 85% 10%, rgba(255,47,121,.12), transparent 34%), linear-gradient(135deg, #10142e, #09091c 68%); }
+.don-words { margin: 90px calc(clamp(24px, 7vw, 112px) * -1) 0; padding: 100px clamp(24px, 7vw, 112px); background: radial-gradient(ellipse at 85% 10%, rgba(201,164,92,.12), transparent 34%), linear-gradient(135deg, #10142e, #09091c 68%); }
 .don-words-heading { max-width: 760px; margin-bottom: 48px; }
-.don-words-heading > p, .conversation-heading > span { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .2em; text-transform: uppercase; }
-.don-words-heading h2 { margin: 16px 0; color: white; font: 600 clamp(48px, 6.5vw, 86px)/.88 "Oswald"; letter-spacing: -.04em; }
+.don-words-heading > p, .conversation-heading > span { color: var(--hot); font: 600 9px "Cinzel"; letter-spacing: .2em; text-transform: uppercase; }
+.don-words-heading h2 { margin: 16px 0; color: white; font: 600 clamp(48px, 6.5vw, 86px)/.88 "Cinzel"; letter-spacing: -.04em; }
 .don-words-heading > span { color: #a6a7bd; font: 600 17px/1.6 "Cormorant Garamond"; }
-.bonasera-conversation { display: grid; grid-template-columns: .72fr 1.28fr; overflow: hidden; border: 1px solid rgba(66,186,255,.18); background: rgba(5,6,17,.42); }
+.bonasera-conversation { display: grid; grid-template-columns: .72fr 1.28fr; overflow: hidden; border: 1px solid rgba(201,164,92,.18); background: rgba(12,9,8,.42); }
 .bonasera-portrait { min-height: 620px; position: relative; overflow: hidden; background: #10142e; }
-.bonasera-portrait::after { content: ""; position: absolute; inset: 30% 0 0; background: linear-gradient(0deg, rgba(5,6,17,.9), transparent); }
+.bonasera-portrait::after { content: ""; position: absolute; inset: 30% 0 0; background: linear-gradient(0deg, rgba(12,9,8,.9), transparent); }
 .bonasera-portrait img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; object-position: center 20%; filter: saturate(.72) contrast(1.08); }
-.bonasera-portrait > span { position: absolute; z-index: 1; left: 28px; right: 24px; bottom: 24px; color: white; font: 600 9px "Oswald"; letter-spacing: .12em; text-transform: uppercase; }
+.bonasera-portrait > span { position: absolute; z-index: 1; left: 28px; right: 24px; bottom: 24px; color: white; font: 600 9px "Cinzel"; letter-spacing: .12em; text-transform: uppercase; }
 .bonasera-copy { padding: clamp(28px, 5vw, 60px); }
 .conversation-heading h3 { margin: 18px 0 0; color: white; font: 600 clamp(30px, 3.5vw, 44px)/1 "Cormorant Garamond"; }
 .bonasera-transcript { margin: 30px 0 16px; padding-left: 22px; border-left: 1px solid var(--cyan); color: #e6e7f2; font: 600 18px/1.8 "Cormorant Garamond"; }
-.bonasera-copy cite { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .14em; text-transform: uppercase; }
+.bonasera-copy cite { color: var(--hot); font: 600 9px "Cinzel"; letter-spacing: .14em; text-transform: uppercase; }
 .family-voices { margin-top: 100px; }
 .family-voices-heading { max-width: 760px; margin-bottom: 36px; }
-.family-voices-heading p { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .2em; text-transform: uppercase; }
-.family-voices-heading h2 { margin: 16px 0 0; color: white; font: 600 clamp(42px, 5.5vw, 72px)/.9 "Oswald"; letter-spacing: -.04em; }
+.family-voices-heading p { color: var(--hot); font: 600 9px "Cinzel"; letter-spacing: .2em; text-transform: uppercase; }
+.family-voices-heading h2 { margin: 16px 0 0; color: white; font: 600 clamp(42px, 5.5vw, 72px)/.9 "Cinzel"; letter-spacing: -.04em; }
 .family-voice-list { display: grid; gap: 16px; }
-.family-voice { display: grid; grid-template-columns: .8fr 1.2fr; min-height: 390px; overflow: hidden; border: 1px solid rgba(66,186,255,.14); background: linear-gradient(145deg, #14162d, #0a0b1c); }
+.family-voice { display: grid; grid-template-columns: .8fr 1.2fr; min-height: 390px; overflow: hidden; border: 1px solid rgba(201,164,92,.14); background: linear-gradient(145deg, #14162d, #0a0b1c); }
 .family-voice.reverse { direction: rtl; }
 .family-voice.reverse .family-voice-copy { direction: ltr; }
 .family-voice-image { min-height: 390px; position: relative; overflow: hidden; background: #10142e; }
@@ -322,117 +322,117 @@ a { color: inherit; }
 .family-voice:hover .family-voice-image img { transform: scale(1.035); }
 .family-voice-placeholder { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; color: #9295ad; font: 600 18px "Cormorant Garamond"; text-align: center; }
 .family-voice-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(28px, 5vw, 60px); }
-.family-voice-copy > span { color: var(--cyan); font: 600 9px "Oswald"; letter-spacing: .15em; text-transform: uppercase; }
+.family-voice-copy > span { color: var(--cyan); font: 600 9px "Cinzel"; letter-spacing: .15em; text-transform: uppercase; }
 .family-voice-copy h3 { margin: 16px 0 5px; color: white; font: 600 clamp(32px, 4vw, 48px)/.95 "Cormorant Garamond"; }
-.family-voice-copy > small { color: #9295ad; font: 500 8px "Oswald"; letter-spacing: .12em; text-transform: uppercase; }
+.family-voice-copy > small { color: #9295ad; font: 500 8px "Cinzel"; letter-spacing: .12em; text-transform: uppercase; }
 .family-voice-copy p { margin: 22px 0 0; color: #c1c2d0; font: 600 17px/1.75 "Cormorant Garamond"; }
 .family-voice-copy .family-voice-note { margin-top: 12px; color: #8588a1; font-style: italic; letter-spacing: 0; text-transform: none; }
 .family-voice-copy blockquote { margin: 22px 0 0; padding-left: 18px; border-left: 1px solid var(--pink); color: #ff8bb5; font: italic 600 19px/1.4 "Cormorant Garamond"; }
-.family-voice-copy blockquote cite { display: block; margin-top: 8px; color: #a6a7bd; font: 600 8px "Oswald"; letter-spacing: .12em; text-transform: uppercase; }
+.family-voice-copy blockquote cite { display: block; margin-top: 8px; color: #a6a7bd; font: 600 8px "Cinzel"; letter-spacing: .12em; text-transform: uppercase; }
 .don-quote-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
-.don-quote { min-height: 230px; display: flex; flex-direction: column; align-items: flex-start; padding: 26px; border: 1px solid rgba(66,186,255,.13); background: rgba(255,255,255,.025); }
-.don-quote > span { color: var(--cyan); font: 600 8px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
+.don-quote { min-height: 230px; display: flex; flex-direction: column; align-items: flex-start; padding: 26px; border: 1px solid rgba(201,164,92,.13); background: rgba(255,255,255,.025); }
+.don-quote > span { color: var(--cyan); font: 600 8px "Cinzel"; letter-spacing: .16em; text-transform: uppercase; }
 .don-quote blockquote { flex: 1; margin: 24px 0; color: white; font: 600 23px/1.2 "Cormorant Garamond"; }
-.don-quote cite { color: #ff72a9; font: 600 9px "Oswald"; letter-spacing: .1em; text-transform: uppercase; }
+.don-quote cite { color: #ff72a9; font: 600 9px "Cinzel"; letter-spacing: .1em; text-transform: uppercase; }
 .don-quote cite small { display: block; margin-top: 6px; color: #9295ad; font-size: 8px; }
 
 .family { min-height: 820px; background: #080816; color: var(--paper); padding-top: 94px; }
 .family-stage { min-height: 726px; padding: 50px clamp(24px, 7vw, 112px) 80px; }
-.section-heading.light { border-color: rgba(66,186,255,.14); }
+.section-heading.light { border-color: rgba(201,164,92,.14); }
 .section-heading.light h2 { color: white; }
 .section-heading.light p { color: var(--hot); }
 .family-layout { display: grid; grid-template-columns: 1.25fr .75fr; gap: clamp(40px, 7vw, 100px); align-items: center; }
-.portrait { height: 540px; position: relative; border: 1px solid rgba(66,186,255,.18); }
+.portrait { height: 540px; position: relative; border: 1px solid rgba(201,164,92,.18); }
 .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; filter: contrast(1.08) saturate(.92); }
-.portrait::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 -180px 120px rgba(5,6,17,.86); }
+.portrait::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 -180px 120px rgba(12,9,8,.86); }
 .portrait-name { position: absolute; z-index: 2; left: 34px; bottom: 28px; direction: ltr; display: flex; flex-direction: column; }
-.portrait-name span { color: #ff72a9; font: 600 9px "Oswald"; letter-spacing: .18em; text-transform: uppercase; }
+.portrait-name span { color: #ff72a9; font: 600 9px "Cinzel"; letter-spacing: .18em; text-transform: uppercase; }
 .portrait-name strong { margin-top: 7px; color: white; font: 600 34px "Cormorant Garamond"; letter-spacing: .03em; }
 .family-quote { max-width: 430px; }
 .family-quote p { color: white; font: 600 clamp(34px, 3.5vw, 48px)/1.08 "Cormorant Garamond"; }
 .family-quote .vito-intro { margin-top: 22px; color: #a6a7bd; font: 600 15px/1.75 "Cormorant Garamond"; }
-.signature { margin-top: 26px; color: var(--cyan); font: italic 28px "Cormorant Garamond"; text-shadow: 0 0 18px rgba(66,186,255,.18); }
+.signature { margin-top: 26px; color: var(--cyan); font: italic 28px "Cormorant Garamond"; text-shadow: 0 0 18px rgba(201,164,92,.18); }
 .light-link { color: #ff72a9; }
 
 .family-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 64px; direction: ltr; }
-.character-card { min-height: 580px; position: relative; overflow: hidden; background: #14172b; border: 1px solid rgba(66,186,255,.12); }
+.character-card { min-height: 580px; position: relative; overflow: hidden; background: #14172b; border: 1px solid rgba(201,164,92,.12); }
 .character-card img { width: 100%; height: 100%; object-fit: cover; object-position: center top; filter: saturate(.72) contrast(1.08); transition: transform 1s, filter .5s; }
 .character-card:hover img { transform: scale(1.035); filter: saturate(.95) contrast(1.05); }
-.character-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(5,6,17,.96) 0, rgba(5,6,17,.18) 62%, transparent); }
+.character-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(12,9,8,.96) 0, rgba(12,9,8,.18) 62%, transparent); }
 .character-overlay { position: absolute; z-index: 2; left: 28px; right: 28px; bottom: 26px; }
-.character-overlay > span { color: var(--cyan); font: 600 9px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
+.character-overlay > span { color: var(--cyan); font: 600 9px "Cinzel"; letter-spacing: .16em; text-transform: uppercase; }
 .character-overlay blockquote { margin: 14px 0 12px; color: white; font: 600 26px/1.05 "Cormorant Garamond"; }
 .character-overlay p { color: #aaaac0; font: 600 13px/1.55 "Cormorant Garamond"; }
 .family-dynamics { padding: 100px 0 30px; }
 .family-dynamics .wide-heading { padding: 0; }
 .family-dynamics-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 38px; }
-.family-dynamic { min-height: 260px; padding: 30px; border: 1px solid rgba(66,186,255,.14); background: linear-gradient(145deg, rgba(20,23,43,.86), rgba(11,12,29,.72)); }
-.family-dynamic > span { color: var(--cyan); font: 600 9px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
+.family-dynamic { min-height: 260px; padding: 30px; border: 1px solid rgba(201,164,92,.14); background: linear-gradient(145deg, rgba(20,23,43,.86), rgba(11,12,29,.72)); }
+.family-dynamic > span { color: var(--cyan); font: 600 9px "Cinzel"; letter-spacing: .16em; text-transform: uppercase; }
 .family-dynamic h3 { margin: 24px 0 12px; color: white; font: 600 30px/1 "Cormorant Garamond"; }
 .family-dynamic p { margin: 0; color: #aaaac0; font: 600 15px/1.7 "Cormorant Garamond"; }
-.moe-section { display: grid; grid-template-columns: .95fr 1.05fr; min-height: 440px; margin-top: 18px; border: 1px solid rgba(66,186,255,.14); direction: ltr; }
+.moe-section { display: grid; grid-template-columns: .95fr 1.05fr; min-height: 440px; margin-top: 18px; border: 1px solid rgba(201,164,92,.14); direction: ltr; }
 .moe-image { min-height: 440px; overflow: hidden; }
 .moe-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; filter: saturate(.78) contrast(1.08); }
 .moe-copy { display: flex; flex-direction: column; justify-content: center; padding: 50px; background: linear-gradient(135deg, #15172e, #24132f); }
-.moe-copy > span { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
+.moe-copy > span { color: var(--hot); font: 600 9px "Cinzel"; letter-spacing: .16em; text-transform: uppercase; }
 .moe-copy blockquote { margin: 18px 0 14px; color: white; font: 600 42px/1 "Cormorant Garamond"; }
 .moe-copy p { max-width: 520px; color: #aaaac0; font: 600 16px/1.7 "Cormorant Garamond"; }
 .moe-copy small { margin-top: 18px; color: var(--cyan); font: 600 13px "Cormorant Garamond"; }
 
 .vito-chapters { display: grid; gap: 18px; margin-top: 18px; direction: ltr; }
-.vito-chapter { min-height: 470px; display: grid; grid-template-columns: 1fr 1fr; border: 1px solid rgba(66,186,255,.14); background: #111329; }
+.vito-chapter { min-height: 470px; display: grid; grid-template-columns: 1fr 1fr; border: 1px solid rgba(201,164,92,.14); background: #111329; }
 .vito-chapter.reverse { direction: rtl; }
 .vito-chapter.reverse .vito-chapter-copy { direction: ltr; }
 .vito-chapter-image { min-height: 470px; overflow: hidden; }
 .vito-chapter-image img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.82) contrast(1.08); transition: transform 1s; }
 .vito-chapter:hover img { transform: scale(1.025); }
 .vito-chapter-copy { display: flex; flex-direction: column; justify-content: center; padding: 48px clamp(28px, 5vw, 64px); }
-.vito-chapter-copy > span { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
+.vito-chapter-copy > span { color: var(--hot); font: 600 9px "Cinzel"; letter-spacing: .16em; text-transform: uppercase; }
 .vito-chapter-copy h3 { margin: 18px 0 14px; color: white; font: 600 38px/1 "Cormorant Garamond"; }
 .vito-chapter-copy p { color: #aaaac0; font: 600 15px/1.75 "Cormorant Garamond"; }
 .vito-chapter-copy blockquote { margin: 16px 0 8px; padding-left: 18px; border-left: 1px solid var(--cyan); color: white; font: 600 24px/1.2 "Cormorant Garamond"; }
 .vito-chapter-copy small { color: #ff72a9; font: 600 12px "Cormorant Garamond"; }
-.vito-values { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 18px; border-top: 1px solid rgba(66,186,255,.14); }
-.vito-values div { display: flex; flex-direction: column; padding: 18px 12px 0 0; border-right: 1px solid rgba(66,186,255,.14); }
+.vito-values { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 18px; border-top: 1px solid rgba(201,164,92,.14); }
+.vito-values div { display: flex; flex-direction: column; padding: 18px 12px 0 0; border-right: 1px solid rgba(201,164,92,.14); }
 .vito-values strong { color: white; font: 600 17px "Cormorant Garamond"; }
-.vito-values span { color: #9295ad; margin-top: 5px; font: 600 8px "Oswald"; text-transform: uppercase; }
+.vito-values span { color: #9295ad; margin-top: 5px; font: 600 8px "Cinzel"; text-transform: uppercase; }
 
 .legacy { min-height: 760px; background: linear-gradient(145deg, #080816, #10142e); color: var(--paper); padding-top: 94px; }
 .legacy-grid { min-height: 620px; display: grid; grid-template-columns: .88fr 1.12fr; direction: ltr; }
 .legacy-copy { direction: ltr; display: flex; flex-direction: column; justify-content: center; padding: 70px clamp(24px, 7vw, 100px); }
-.legacy-copy h2 { margin: 12px 0 22px; color: white; font: 600 clamp(52px, 5.8vw, 78px)/.88 "Oswald"; letter-spacing: -.04em; }
+.legacy-copy h2 { margin: 12px 0 22px; color: white; font: 600 clamp(52px, 5.8vw, 78px)/.88 "Cinzel"; letter-spacing: -.04em; }
 .legacy-copy h2 em { display: block; color: #ff62a1; font-style: normal; font-family: "Cormorant Garamond"; }
 .legacy-copy > p:not(.eyebrow) { max-width: 470px; color: #aaaabe; font: 600 17px/1.7 "Cormorant Garamond"; }
 .award-row { display: flex; gap: 10px; margin-top: 14px; }
-.award-row span { padding: 8px 10px; border: 1px solid rgba(66,186,255,.24); color: #bfc1d4; font: 600 8px "Oswald"; letter-spacing: .1em; text-transform: uppercase; }
-.outline-button { width: fit-content; height: 52px; display: inline-flex; align-items: center; gap: 28px; margin-top: 24px; padding: 0 22px; border: 1px solid rgba(66,186,255,.36); color: white; text-decoration: none; font: 600 10px "Oswald"; letter-spacing: .1em; text-transform: uppercase; transition: .25s; }
-.outline-button:hover { background: var(--pink); border-color: var(--pink); box-shadow: 0 14px 34px rgba(255,47,121,.22); }
-.legacy-image { position: relative; overflow: hidden; border-left: 1px solid rgba(66,186,255,.12); }
+.award-row span { padding: 8px 10px; border: 1px solid rgba(201,164,92,.24); color: #bfc1d4; font: 600 8px "Cinzel"; letter-spacing: .1em; text-transform: uppercase; }
+.outline-button { width: fit-content; height: 52px; display: inline-flex; align-items: center; gap: 28px; margin-top: 24px; padding: 0 22px; border: 1px solid rgba(201,164,92,.36); color: white; text-decoration: none; font: 600 10px "Cinzel"; letter-spacing: .1em; text-transform: uppercase; transition: .25s; }
+.outline-button:hover { background: var(--pink); border-color: var(--pink); box-shadow: 0 14px 34px rgba(201,164,92,.22); }
+.legacy-image { position: relative; overflow: hidden; border-left: 1px solid rgba(201,164,92,.12); }
 .legacy-image img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.9) contrast(1.08); }
-.legacy-image::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #080816, transparent 18%, transparent 82%, rgba(255,47,121,.08)); }
-.glow { position: absolute; z-index: 2; width: 220px; height: 220px; right: 12%; top: 10%; border-radius: 50%; background: rgba(66,186,255,.18); filter: blur(60px); }
-.production-strip { height: 125px; display: grid; grid-template-columns: repeat(4, 1fr); background: #11142a; direction: ltr; border-top: 1px solid rgba(66,186,255,.12); }
-.production-strip > div { display: flex; flex-direction: column; justify-content: center; padding: 0 clamp(18px, 3vw, 48px); border-right: 1px solid rgba(66,186,255,.12); }
+.legacy-image::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #080816, transparent 18%, transparent 82%, rgba(201,164,92,.08)); }
+.glow { position: absolute; z-index: 2; width: 220px; height: 220px; right: 12%; top: 10%; border-radius: 50%; background: rgba(201,164,92,.18); filter: blur(60px); }
+.production-strip { height: 125px; display: grid; grid-template-columns: repeat(4, 1fr); background: #11142a; direction: ltr; border-top: 1px solid rgba(201,164,92,.12); }
+.production-strip > div { display: flex; flex-direction: column; justify-content: center; padding: 0 clamp(18px, 3vw, 48px); border-right: 1px solid rgba(201,164,92,.12); }
 .legacy-continuation { margin: 18px clamp(24px, 7vw, 112px) 80px; }
-.production-strip span { color: #8588a1; font: 600 8px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
+.production-strip span { color: #8588a1; font: 600 8px "Cinzel"; letter-spacing: .16em; text-transform: uppercase; }
 .production-strip strong { margin-top: 7px; color: white; font: 600 18px "Cormorant Garamond"; }
 
-.trailer-modal { position: fixed; z-index: 100; inset: 0; display: grid; place-items: center; background: rgba(5,6,17,.94); backdrop-filter: blur(18px); }
-.modal-close { position: absolute; top: 26px; right: 26px; width: 44px; height: 44px; border: 1px solid rgba(66,186,255,.38); border-radius: 50%; background: transparent; color: white; font-size: 24px; cursor: pointer; }
-.trailer-frame { width: min(900px, 86vw); aspect-ratio: 16/9; border: 1px solid rgba(66,186,255,.18); box-shadow: 0 30px 100px rgba(255,47,121,.12); }
+.trailer-modal { position: fixed; z-index: 100; inset: 0; display: grid; place-items: center; background: rgba(12,9,8,.94); backdrop-filter: blur(18px); }
+.modal-close { position: absolute; top: 26px; right: 26px; width: 44px; height: 44px; border: 1px solid rgba(201,164,92,.38); border-radius: 50%; background: transparent; color: white; font-size: 24px; cursor: pointer; }
+.trailer-frame { width: min(900px, 86vw); aspect-ratio: 16/9; border: 1px solid rgba(201,164,92,.18); box-shadow: 0 30px 100px rgba(201,164,92,.12); }
 .trailer-art { height: 100%; display: grid; place-content: center; text-align: center; background: url("/Neon%20Noir%20Mafia%20Poster.png") center 36% / cover; position: relative; }
-.trailer-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(120deg, rgba(5,6,17,.82), rgba(255,47,121,.12)); }
+.trailer-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(120deg, rgba(12,9,8,.82), rgba(201,164,92,.12)); }
 .trailer-art span, .trailer-art strong { position: relative; z-index: 2; }
-.trailer-art span { color: #e35d9a; font: 600 clamp(44px, 8vw, 100px) "Oswald"; }
+.trailer-art span { color: #e35d9a; font: 600 clamp(44px, 8vw, 100px) "Cinzel"; }
 .trailer-art strong { color: var(--cyan); letter-spacing: .5em; }
 
 /* Home editorial sections */
-.home-circle { min-height: 470px; display: grid; grid-template-columns: 1.25fr .75fr; align-items: end; gap: 60px; padding: 100px clamp(24px, 8vw, 128px); background: linear-gradient(135deg, #09091c, #10142e); border-bottom: 1px solid rgba(66,186,255,.12); }
-.circle-heading p, .wide-heading p, .enemies-heading p { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .18em; text-transform: uppercase; }
-.circle-heading h2 { max-width: 760px; margin: 18px 0 0; color: white; font: 600 clamp(62px, 8vw, 110px)/.78 "Oswald"; letter-spacing: -.05em; }
+.home-circle { min-height: 470px; display: grid; grid-template-columns: 1.25fr .75fr; align-items: end; gap: 60px; padding: 100px clamp(24px, 8vw, 128px); background: linear-gradient(135deg, #09091c, #10142e); border-bottom: 1px solid rgba(201,164,92,.12); }
+.circle-heading p, .wide-heading p, .enemies-heading p { color: var(--hot); font: 600 9px "Cinzel"; letter-spacing: .18em; text-transform: uppercase; }
+.circle-heading h2 { max-width: 760px; margin: 18px 0 0; color: white; font: 600 clamp(62px, 8vw, 110px)/.78 "Cinzel"; letter-spacing: -.05em; }
 .circle-intro { max-width: 420px; padding-bottom: 12px; }
 .circle-intro p { color: #aaaabe; font: 600 18px/1.7 "Cormorant Garamond"; }
-.circle-intro span { display: block; margin-top: 28px; color: var(--cyan); font: 600 9px "Oswald"; letter-spacing: .16em; text-transform: uppercase; }
+.circle-intro span { display: block; margin-top: 28px; color: var(--cyan); font: 600 9px "Cinzel"; letter-spacing: .16em; text-transform: uppercase; }
 .portrait-chapter { min-height: 680px; display: grid; grid-template-columns: 1fr 1fr; direction: ltr; }
 .chapter-visual { min-height: 680px; overflow: hidden; }
 .chapter-visual img { width: 100%; height: 100%; object-fit: cover; object-position: center top; filter: saturate(.82) contrast(1.08); transition: transform 1.2s; }
@@ -443,65 +443,65 @@ a { color: inherit; }
 .chapter-dark .chapter-visual { order: 2; }
 .chapter-dark .chapter-copy { order: 1; }
 .chapter-cream { background: linear-gradient(135deg, #10142e, #1b1637); }
-.chapter-copy > span { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .18em; text-transform: uppercase; }
-.chapter-copy h3 { margin: 18px 0 16px; color: white; font: 600 clamp(58px, 7vw, 92px)/.82 "Oswald"; letter-spacing: -.04em; }
+.chapter-copy > span { color: var(--hot); font: 600 9px "Cinzel"; letter-spacing: .18em; text-transform: uppercase; }
+.chapter-copy h3 { margin: 18px 0 16px; color: white; font: 600 clamp(58px, 7vw, 92px)/.82 "Cinzel"; letter-spacing: -.04em; }
 .chapter-copy blockquote { max-width: 620px; margin: 24px 0 14px; padding-left: 20px; border-left: 1px solid var(--cyan); color: white; font: 600 28px/1.12 "Cormorant Garamond"; }
 .chapter-copy p { max-width: 560px; color: #b0b1c5; font: 600 17px/1.75 "Cormorant Garamond"; }
-.chapter-copy small { margin-top: 28px; color: var(--cyan); font: 600 8px "Oswald"; letter-spacing: .14em; text-transform: uppercase; }
-.wide-heading { display: grid; grid-template-columns: 1fr 2fr; align-items: end; margin-bottom: 60px; border-bottom: 1px solid rgba(66,186,255,.14); }
-.wide-heading h2 { margin: 0 0 28px; color: white; font: 600 clamp(52px, 7vw, 92px)/.82 "Oswald"; letter-spacing: -.04em; }
-.home-family { padding: 112px clamp(24px, 7vw, 112px); background: radial-gradient(ellipse at 12% 50%, rgba(255,47,121,.1), transparent 38%), #080816; }
+.chapter-copy small { margin-top: 28px; color: var(--cyan); font: 600 8px "Cinzel"; letter-spacing: .14em; text-transform: uppercase; }
+.wide-heading { display: grid; grid-template-columns: 1fr 2fr; align-items: end; margin-bottom: 60px; border-bottom: 1px solid rgba(201,164,92,.14); }
+.wide-heading h2 { margin: 0 0 28px; color: white; font: 600 clamp(52px, 7vw, 92px)/.82 "Cinzel"; letter-spacing: -.04em; }
+.home-family { padding: 112px clamp(24px, 7vw, 112px); background: radial-gradient(ellipse at 12% 50%, rgba(201,164,92,.1), transparent 38%), #080816; }
 .home-section-heading { display: grid; grid-template-columns: 1.2fr .8fr; align-items: end; gap: clamp(32px, 7vw, 100px); }
-.home-section-heading > .reveal > p { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .2em; text-transform: uppercase; }
-.home-section-heading h2 { margin: 20px 0 32px; color: white; font: 600 clamp(58px, 7.5vw, 104px)/.82 "Oswald"; letter-spacing: -.05em; }
+.home-section-heading > .reveal > p { color: var(--hot); font: 600 9px "Cinzel"; letter-spacing: .2em; text-transform: uppercase; }
+.home-section-heading h2 { margin: 20px 0 32px; color: white; font: 600 clamp(58px, 7.5vw, 104px)/.82 "Cinzel"; letter-spacing: -.05em; }
 .home-section-intro { max-width: 440px; justify-self: end; padding-bottom: 24px; }
 .home-section-intro p { margin: 0; color: #aaaabe; font: 600 18px/1.7 "Cormorant Garamond"; }
 .family-house { display: grid; grid-template-columns: .72fr 1.28fr; gap: 18px; margin-top: 24px; }
-.family-don { min-height: 680px; position: relative; overflow: hidden; border: 1px solid rgba(66,186,255,.18); background: #111329; }
-.family-don::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(5,6,17,.96), transparent 65%); }
+.family-don { min-height: 680px; position: relative; overflow: hidden; border: 1px solid rgba(201,164,92,.18); background: #111329; }
+.family-don::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(12,9,8,.96), transparent 65%); }
 .family-don img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; object-position: center 25%; filter: saturate(.75) contrast(1.1); }
 .family-don > div { position: absolute; z-index: 1; left: 32px; right: 24px; bottom: 34px; }
-.family-don span, .family-lineage-heading > span, .family-advisors > span { color: var(--cyan); font: 600 9px "Oswald"; letter-spacing: .18em; text-transform: uppercase; }
+.family-don span, .family-lineage-heading > span, .family-advisors > span { color: var(--cyan); font: 600 9px "Cinzel"; letter-spacing: .18em; text-transform: uppercase; }
 .family-don h3 { margin: 14px 0 6px; color: white; font: 600 clamp(32px, 4vw, 52px)/1 "Cormorant Garamond"; }
-.family-don small { color: #bbbcd1; font: 600 12px "Oswald"; letter-spacing: .12em; text-transform: uppercase; }
-.family-lineage { padding: clamp(28px, 4vw, 56px); border: 1px solid rgba(66,186,255,.14); background: linear-gradient(145deg, rgba(18,20,43,.9), rgba(9,9,28,.9)); }
-.family-lineage-heading { padding-bottom: 28px; border-bottom: 1px solid rgba(66,186,255,.15); }
+.family-don small { color: #bbbcd1; font: 600 12px "Cinzel"; letter-spacing: .12em; text-transform: uppercase; }
+.family-lineage { padding: clamp(28px, 4vw, 56px); border: 1px solid rgba(201,164,92,.14); background: linear-gradient(145deg, rgba(18,20,43,.9), rgba(20,15,13,.9)); }
+.family-lineage-heading { padding-bottom: 28px; border-bottom: 1px solid rgba(201,164,92,.15); }
 .family-lineage-heading h3 { max-width: 540px; margin: 14px 0 0; color: white; font: 600 clamp(28px, 3.6vw, 48px)/1 "Cormorant Garamond"; }
 .family-children { display: grid; grid-template-columns: repeat(2, 1fr); }
-.family-child { min-height: 150px; padding: 25px 22px 18px 0; border-bottom: 1px solid rgba(66,186,255,.12); }
-.family-child:nth-child(odd) { border-right: 1px solid rgba(66,186,255,.12); }
+.family-child { min-height: 150px; padding: 25px 22px 18px 0; border-bottom: 1px solid rgba(201,164,92,.12); }
+.family-child:nth-child(odd) { border-right: 1px solid rgba(201,164,92,.12); }
 .family-child:nth-child(even) { padding-left: 22px; }
-.family-child > span { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .16em; }
+.family-child > span { color: var(--hot); font: 600 9px "Cinzel"; letter-spacing: .16em; }
 .family-child h4 { margin: 12px 0 6px; color: white; font: 600 24px "Cormorant Garamond"; }
-.family-child small, .family-advisor small { color: #9295ad; font: 500 9px "Oswald"; letter-spacing: .1em; text-transform: uppercase; }
+.family-child small, .family-advisor small { color: #9295ad; font: 500 9px "Cinzel"; letter-spacing: .1em; text-transform: uppercase; }
 .family-advisors { display: grid; grid-template-columns: 1fr; gap: 12px; padding-top: 24px; }
 .family-advisors > span { margin-bottom: 4px; }
-.family-advisor { display: flex; justify-content: space-between; gap: 16px; padding: 0 0 12px; border-bottom: 1px solid rgba(66,186,255,.1); }
+.family-advisor { display: flex; justify-content: space-between; gap: 16px; padding: 0 0 12px; border-bottom: 1px solid rgba(201,164,92,.1); }
 .family-advisor strong { color: #e7e8f2; font: 600 16px "Cormorant Garamond"; }
 .home-opposition { padding: 112px clamp(24px, 7vw, 112px); background: linear-gradient(145deg, #10142e, #09091c 68%); }
 .opposition-heading { margin-bottom: 42px; }
 .opposition-heading h2 { max-width: 760px; }
-.opposition-feature { display: grid; grid-template-columns: 1fr 1fr; min-height: 520px; border: 1px solid rgba(66,186,255,.16); background: #0c0d22; }
+.opposition-feature { display: grid; grid-template-columns: 1fr 1fr; min-height: 520px; border: 1px solid rgba(201,164,92,.16); background: #0c0d22; }
 .opposition-feature-image { min-height: 520px; overflow: hidden; }
 .opposition-feature-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; filter: saturate(.76) contrast(1.08); }
 .opposition-feature-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(32px, 6vw, 78px); }
-.opposition-feature-copy > span, .opposition-roster-heading > span { color: var(--hot); font: 600 9px "Oswald"; letter-spacing: .18em; text-transform: uppercase; }
-.opposition-feature-copy h3 { margin: 20px 0 8px; color: white; font: 600 clamp(42px, 5vw, 68px)/.9 "Oswald"; letter-spacing: -.04em; }
-.opposition-feature-copy small { color: var(--cyan); font: 600 9px "Oswald"; letter-spacing: .1em; text-transform: uppercase; }
+.opposition-feature-copy > span, .opposition-roster-heading > span { color: var(--hot); font: 600 9px "Cinzel"; letter-spacing: .18em; text-transform: uppercase; }
+.opposition-feature-copy h3 { margin: 20px 0 8px; color: white; font: 600 clamp(42px, 5vw, 68px)/.9 "Cinzel"; letter-spacing: -.04em; }
+.opposition-feature-copy small { color: var(--cyan); font: 600 9px "Cinzel"; letter-spacing: .1em; text-transform: uppercase; }
 .opposition-feature-copy p { color: #aaaabe; font: 600 17px/1.7 "Cormorant Garamond"; }
 .opposition-feature-copy blockquote { margin: 14px 0 0; padding-left: 18px; border-left: 1px solid var(--pink); color: white; font: italic 600 22px/1.25 "Cormorant Garamond"; }
 .opposition-roster { display: grid; grid-template-columns: .7fr 1.3fr; margin-top: 76px; }
-.opposition-roster-heading { grid-row: span 8; padding: 26px 40px 0 0; border-top: 1px solid rgba(255,47,121,.35); }
+.opposition-roster-heading { grid-row: span 8; padding: 26px 40px 0 0; border-top: 1px solid rgba(201,164,92,.35); }
 .opposition-roster-heading p { max-width: 250px; margin-top: 22px; color: white; font: 600 34px/1.05 "Cormorant Garamond"; }
-.opposition-entry { display: grid; grid-template-columns: 44px .8fr 1.2fr; align-items: start; gap: 22px; padding: 24px 0; border-top: 1px solid rgba(66,186,255,.13); }
-.opposition-entry > span { padding-top: 4px; color: var(--hot); font: 600 10px "Oswald"; }
+.opposition-entry { display: grid; grid-template-columns: 44px .8fr 1.2fr; align-items: start; gap: 22px; padding: 24px 0; border-top: 1px solid rgba(201,164,92,.13); }
+.opposition-entry > span { padding-top: 4px; color: var(--hot); font: 600 10px "Cinzel"; }
 .opposition-entry h3 { margin: 0 0 5px; color: white; font: 600 22px "Cormorant Garamond"; }
-.opposition-entry small { color: var(--cyan); font: 500 8px "Oswald"; letter-spacing: .12em; text-transform: uppercase; }
+.opposition-entry small { color: var(--cyan); font: 500 8px "Cinzel"; letter-spacing: .12em; text-transform: uppercase; }
 .opposition-entry p { margin: 0; color: #9699b0; font: 600 14px/1.6 "Cormorant Garamond"; }
 
 @media (max-width: 900px) {
   .nav { grid-template-columns: 1fr auto; }
-  .nav nav { position: fixed; top: 74px; right: 16px; width: 220px; padding: 24px; flex-direction: column; background: rgba(7,7,24,.97); border: 1px solid rgba(66,186,255,.16); opacity: 0; transform: translateY(-10px); pointer-events: none; }
+  .nav nav { position: fixed; top: 74px; right: 16px; width: 220px; padding: 24px; flex-direction: column; background: rgba(14,10,9,.97); border: 1px solid rgba(201,164,92,.16); opacity: 0; transform: translateY(-10px); pointer-events: none; }
   .nav nav.open { opacity: 1; transform: translateY(0); pointer-events: auto; }
   .menu-button { display: grid; }
   .hero-copy { width: 82%; }
@@ -584,4 +584,424 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* 1950s Chiaroscuro & Warm Film Toning */
+img { filter: sepia(0.22) contrast(1.08) brightness(0.9) saturate(0.7); }
+.hero-backdrop { filter: sepia(0.28) contrast(1.12) brightness(0.84) saturate(0.64); }
+
+
+/* Bonasera & Don Corleone Opening Scene */
+.bonasera-scene {
+  position: relative;
+  padding: clamp(80px, 10vw, 140px) clamp(24px, 7vw, 110px);
+  background:
+    radial-gradient(circle at 50% 0%, rgba(201, 164, 92, 0.08), transparent 55%),
+    linear-gradient(180deg, var(--ink), var(--void));
+  border-top: 1px solid rgba(201, 164, 92, 0.18);
+}
+
+.bonasera-header {
+  max-width: 720px;
+  margin: 0 auto 64px;
+  text-align: center;
+}
+
+.bonasera-header h2 {
+  margin: 0 0 18px;
+  font: 600 clamp(32px, 4.5vw, 56px) / 1.06 "Cinzel", serif;
+  color: var(--paper);
+}
+
+.bonasera-lead {
+  margin: 0;
+  color: var(--muted);
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+.bonasera-timeline {
+  max-width: 980px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.bonasera-entry {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  padding: 28px 32px;
+  background: linear-gradient(180deg, rgba(29, 21, 18, 0.72), rgba(14, 10, 9, 0.92));
+  border: 1px solid rgba(201, 164, 92, 0.16);
+  border-left: 3px solid rgba(201, 164, 92, 0.45);
+}
+
+.bonasera-entry.is-vito {
+  border-left-color: #7a1c1c;
+  background: linear-gradient(180deg, rgba(34, 20, 18, 0.8), rgba(14, 10, 9, 0.95));
+}
+
+.bonasera-entry.has-image {
+  grid-template-columns: minmax(240px, 340px) 1fr;
+  align-items: center;
+}
+
+.bonasera-figure {
+  margin: 0;
+}
+
+.bonasera-figure img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  border: 1px solid rgba(201, 164, 92, 0.28);
+}
+
+.bonasera-figure figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font: italic 500 14px/1.4 "Cormorant Garamond", serif;
+}
+
+.bonasera-speaker {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--pink);
+  font: 600 12px "Cinzel", serif;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.bonasera-entry.is-vito .bonasera-speaker {
+  color: #e3c47e;
+}
+
+.bonasera-speech blockquote {
+  margin: 0;
+  color: var(--paper);
+  font: 400 clamp(18px, 1.45vw, 22px) / 1.65 "EB Garamond", "Cormorant Garamond", serif;
+}
+
+@media (max-width: 760px) {
+  .bonasera-entry.has-image {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Distinct 1950s UI Sections for Each Corleone Child */
+.family-children-distinct {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.family-children-distinct .family-child {
+  position: relative;
+  padding: 28px 26px;
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.family-children-distinct .family-child:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
+}
+
+/* 01 — Sonny: Crimson Velvet Dossier */
+.child-spotlight-0 {
+  background: linear-gradient(135deg, rgba(122, 28, 28, 0.28), rgba(14, 10, 9, 0.96));
+  border: 1px solid rgba(201, 164, 92, 0.22);
+  border-left: 4px solid #8f2424;
+  text-align: left;
+}
+.child-spotlight-0 .child-index {
+  font: 700 40px/1 "Cinzel", serif;
+  color: rgba(201, 164, 92, 0.24);
+  margin-bottom: 12px;
+  display: block;
+}
+
+/* 02 — Michael: Imperial Gold Double-Frame Plaque */
+.child-spotlight-1 {
+  background: radial-gradient(circle at top right, rgba(201, 164, 92, 0.14), rgba(12, 9, 8, 0.98));
+  border: 1px solid rgba(201, 164, 92, 0.55);
+  outline: 1px solid rgba(201, 164, 92, 0.18);
+  outline-offset: -8px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.child-spotlight-1 .child-index {
+  color: #e3c47e;
+  letter-spacing: 0.35em;
+  font: 600 12px "Cinzel", serif;
+  margin-bottom: 10px;
+  display: block;
+}
+.child-spotlight-1 h4 {
+  font-size: 24px;
+  letter-spacing: 0.08em;
+}
+
+/* 03 — Fredo: Warm Walnut Ledger Strip */
+.child-spotlight-2 {
+  background: linear-gradient(90deg, rgba(29, 21, 18, 0.9), rgba(18, 13, 11, 0.96));
+  border-top: 1px dashed rgba(201, 164, 92, 0.35);
+  border-bottom: 1px dashed rgba(201, 164, 92, 0.35);
+  border-left: none;
+  border-right: none;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.child-spotlight-2 .child-index {
+  font: italic 600 28px "Cormorant Garamond", serif;
+  color: var(--muted);
+  padding-right: 18px;
+  border-right: 1px solid rgba(201, 164, 92, 0.22);
+}
+
+/* 04 — Connie: Champagne Cameo Card */
+.child-spotlight-3 {
+  background: linear-gradient(180deg, rgba(242, 234, 220, 0.07), rgba(20, 15, 13, 0.95));
+  border: 1px solid rgba(242, 234, 220, 0.22);
+  border-radius: 14px 2px 14px 2px;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.child-spotlight-3 .child-index {
+  color: var(--paper);
+  font: 500 13px "Cinzel", serif;
+  letter-spacing: 0.28em;
+  opacity: 0.7;
+}
+.child-spotlight-3 small {
+  font-style: italic;
+}
+
+@media (max-width: 760px) {
+  .family-children-distinct {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Redesigned 1950s Editorial Portrait Chapters */
+.portrait-chapter-v2 {
+  padding: clamp(56px, 7vw, 96px) clamp(24px, 7vw, 110px);
+  background: var(--void);
+  border-bottom: 1px solid rgba(201, 164, 92, 0.14);
+}
+
+.portrait-chapter-v2.chapter-michael {
+  background: var(--ink);
+}
+
+.chapter-v2-card {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(280px, 440px) 1fr;
+  gap: clamp(32px, 5vw, 64px);
+  align-items: center;
+  padding: clamp(24px, 4vw, 44px);
+  background: linear-gradient(135deg, rgba(29, 21, 18, 0.78), rgba(12, 9, 8, 0.96));
+  border: 1px solid rgba(201, 164, 92, 0.28);
+  outline: 1px solid rgba(201, 164, 92, 0.1);
+  outline-offset: -10px;
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.6);
+}
+
+.chapter-v2-card.reverse {
+  grid-template-columns: 1fr minmax(280px, 440px);
+}
+
+.chapter-v2-card.reverse .chapter-v2-visual {
+  order: 2;
+}
+
+.chapter-v2-visual img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  border: 1px solid rgba(201, 164, 92, 0.35);
+}
+
+.chapter-v2-kicker {
+  display: block;
+  color: var(--pink);
+  font: 600 11px "Cinzel", serif;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.chapter-v2-copy h3 {
+  margin: 0 0 14px;
+  font: 600 clamp(28px, 3.4vw, 44px) / 1.08 "Cinzel", serif;
+  color: var(--paper);
+}
+
+.chapter-v2-quote {
+  margin: 0 0 18px;
+  padding-left: 16px;
+  border-left: 2px solid #7a1c1c;
+  color: #e3c47e;
+  font: italic 600 clamp(19px, 1.6vw, 23px) / 1.4 "Cormorant Garamond", serif;
+}
+
+.chapter-v2-desc {
+  margin: 0 0 26px;
+  color: var(--muted);
+  font: 400 19px / 1.65 "EB Garamond", "Cormorant Garamond", serif;
+}
+
+@media (max-width: 860px) {
+  .chapter-v2-card,
+  .chapter-v2-card.reverse {
+    grid-template-columns: 1fr;
+  }
+
+  .chapter-v2-card.reverse .chapter-v2-visual {
+    order: 0;
+  }
+}
+
+.chapter-v2-visual.is-full-poster img {
+  aspect-ratio: auto;
+  object-fit: contain;
+  max-height: 540px;
+  background: #0c0908;
+}
+
+/* 1950s Screenplay & Editorial Conversation Frame */
+.bonasera-frame {
+  max-width: 1060px;
+  margin: 0 auto;
+  border: 1px solid rgba(201, 164, 92, 0.32);
+  outline: 1px solid rgba(201, 164, 92, 0.12);
+  outline-offset: -10px;
+  background: linear-gradient(180deg, rgba(20, 15, 13, 0.94), rgba(10, 7, 6, 0.98));
+  padding: clamp(22px, 4vw, 48px);
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.72);
+}
+
+.bonasera-frame-bar {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 18px;
+  margin-bottom: 36px;
+  border-bottom: 1px solid rgba(201, 164, 92, 0.25);
+  color: var(--pink);
+  font: 600 11px "Cinzel", serif;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.bonasera-speaker-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.bonasera-turn {
+  color: rgba(201, 164, 92, 0.45);
+  font: 500 11px "Cinzel", serif;
+  letter-spacing: 0.2em;
+}
+
+/* 4 Distinct Beat Layouts — Not WhatsApp Bubbles */
+.bonasera-entry.beat-0 {
+  border: none;
+  border-left: 3px solid var(--pink);
+  background: linear-gradient(90deg, rgba(201, 164, 92, 0.06), transparent 70%);
+  padding: 28px 30px;
+}
+
+.bonasera-entry.beat-1 {
+  border: none;
+  border-top: 1px solid rgba(201, 164, 92, 0.22);
+  border-bottom: 1px solid rgba(201, 164, 92, 0.22);
+  background: transparent;
+  text-align: center;
+  padding: 32px clamp(16px, 6vw, 72px);
+}
+.bonasera-entry.beat-1 .bonasera-speaker-row {
+  justify-content: center;
+}
+.bonasera-entry.beat-1 blockquote {
+  font-style: italic;
+  color: #e3c47e;
+}
+
+.bonasera-entry.beat-2 {
+  border: 1px dashed rgba(201, 164, 92, 0.28);
+  background: rgba(29, 21, 18, 0.55);
+  padding: 26px 30px;
+}
+
+.bonasera-entry.beat-3 {
+  border: none;
+  border-right: 3px solid #7a1c1c;
+  background: linear-gradient(270deg, rgba(122, 28, 28, 0.16), transparent 75%);
+  text-align: right;
+  padding: 26px 30px;
+}
+.bonasera-entry.beat-3 .bonasera-speaker-row {
+  flex-direction: row-reverse;
+}
+
+/* Widen Bonasera Frame & Add 1950s Architectural Side Rails */
+.bonasera-frame {
+  max-width: min(1400px, 94vw);
+  position: relative;
+}
+
+.bonasera-frame::before,
+.bonasera-frame::after {
+  content: "";
+  position: absolute;
+  top: 28px;
+  bottom: 28px;
+  width: 1px;
+  background: linear-gradient(180deg, transparent, rgba(201, 164, 92, 0.32) 15%, rgba(201, 164, 92, 0.32) 85%, transparent);
+  pointer-events: none;
+}
+
+.bonasera-frame::before {
+  left: -18px;
+}
+
+.bonasera-frame::after {
+  right: -18px;
+}
+
+.bonasera-timeline {
+  max-width: 100%;
+}
+
+.bonasera-entry.has-image {
+  grid-template-columns: minmax(280px, 420px) 1fr;
+  gap: 36px;
+}
+
+@media (max-width: 900px) {
+  .bonasera-frame::before,
+  .bonasera-frame::after {
+    display: none;
+  }
+}
+
+/* Widen Editorial Dossier Cards */
+.chapter-v2-card {
+  max-width: min(1400px, 94vw);
 }

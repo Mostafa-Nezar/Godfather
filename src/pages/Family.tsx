@@ -100,7 +100,7 @@ export default function Family() {
 
         <div className="family-cards character-cards">
           <Reveal className="character-card michael-card">
-            <img src={castImages.michael} alt="Al Pacino as Michael Corleone" />
+            <img src={"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNZIyMhWv3c9ojmYaDi63BRgBruPyQQzWLz1nBhzZIIQ&s=10"} alt="Al Pacino as Michael Corleone" />
             <div className="character-overlay">
               <span>01 · Michael Corleone</span>
               <blockquote>
@@ -129,7 +129,7 @@ export default function Family() {
           </Reveal>
 
           <Reveal className="character-card">
-            <img src={castImages.sonny} alt="James Caan as Sonny Corleone" />
+            <img src={"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREMt4kZ_uyE8IjnQuMrNk1hVbxGGnUHSoSNqsTzAVidA&s=10"} alt="James Caan as Sonny Corleone" />
             <div className="character-overlay">
               <span>03 · Sonny Corleone</span>
               <blockquote>
